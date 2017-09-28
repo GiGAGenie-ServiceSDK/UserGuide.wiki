@@ -1,4 +1,4 @@
-# GiGA Genie Service SDK 이용가이드
+# GiGA Genie Service SDK User Guide
 
 **<h2>기가지니 서비스SDK 이용가이드 및 예제를 확인하실 수 있습니다.</h2>**
 
