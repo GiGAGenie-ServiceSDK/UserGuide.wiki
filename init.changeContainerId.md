@@ -30,17 +30,17 @@
 var options={};
 options.containerId=”asdnblkb1231lkj3nrlkjlkjsfsdf”;
 gigagenie.init.changeContainerID(options,function(result_cd,result_msg,extra){
-if(result_cd===200){
-console.log("containerID changed”);
-};
+    if(result_cd===200){
+        console.log("containerID changed”);
+    };
 });
 
 //promise 방식
 var options={};
 options.containerId=”asdnblkb1231lkj3nrlkjlkjsfsdf”;
 gigagenie.init.changeContainerId(options).then(function(extra){
-console.log("containerid changed”);
+    console.log("containerid changed”);
 }).catch(function(result_cd,result_msg,extra){
-  console.log(“containerid change fail”);
+    console.log(“containerid change fail”);
 })
 </code></pre>
