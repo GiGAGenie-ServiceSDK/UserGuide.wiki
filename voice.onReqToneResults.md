@@ -1,31 +1,26 @@
-# 음성인식 도메인 설정 API
+# 화자식별 목소리 등록 이벤트 수신 API
 
-<h2> gigagenie.voice.setVoiceRecogDomain </h2>
+<h2> gigagenie.voice.onReqToneResults</h2>
 
-<p>기가지니의 음성인식을 위한 도메인을 설정한다. 앱이 다시 시작되거나, 로드되는 페이지가 바뀔 경우 그리고 5분이 지나면 공통으로 초기화 된다. 특정 시간이 지나서 초기화 되는 경우 4.2.15 onVocDomainTimeout 이 발생한다.</p>
+<p>화자인식(식별/인증) 목소리 등록 요청 Push 를 보내고 해당 결과를 수신하는 콜백이다.</p>
 <ul>
 <li>
-<p>function setVoiceRecogDomain</p>
+<p>gigagenie.voice.onRegToneResults 콜백 구현</p>
 </li>
 <li>
-options는 다음과 같이 설정한다.
-<ul>
+콜백은 function callback(extra) 로 구현해야 하며 extra이는 다음의 값이 전달된다.<ul>
 <li>
-<p>options.domainCode : Number, Mandatory 다음의 값을 가진다.</p>
+<p>extra.regResult: String, Mandatory 로 등록 이벤트 이다. 다음의 값을 가진다</p>
 <ul>
-<li>options.domainCode = 0 : 공통</li>
-<li>options.domainCode = 1 : 금융</li>
-<li>options.domainCode = 2 : 비밀번호</li>
+<li>extra.regEvent=”01”: (화자식별) 목소리 등록 모드</li>
+<li>extra.regEvent=”03”: (화자식별) 목소리 종료 모드</li>
+<li>extra.regEvent=”04”: (화자식별) 목소리 취소 모드</li>
+<li>extra.regEvent=”11”: (화자인증) 목소리 등록 모드</li>
+<li>extra.regEvent=”13”: (화자인증) 목소리 종료 모드</li>
+<li>extra.regEvent=”14”: (화자인증) 목소리 취소 모드</li>
 </ul>
 </li>
 </ul>
-<li>
-<p>result_cd에 다음의 값이 전달된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 에러</li>
-</ul>
-</li>
 </li>
 <li>
 <p>사용 예 </p>
@@ -33,11 +28,10 @@ options는 다음과 같이 설정한다.
 </ul>
 
 <pre><code>//callback 방식
-var options={};
-options.domainCode=1;
-gigagenie.voice.setVoiceRecogDomain(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-        console.log("Keyword setting is success.");
-    };
+gigagenie.voice.onReqToneResult=function(extra){
+    if(extra.reqEvent===”01”){
+    } else if ( ......
+       ......
+    }
 });
 </code></pre>
