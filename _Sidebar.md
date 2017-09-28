@@ -11,6 +11,9 @@
 * [4.2 Voice API][4.2]
   * [voice.getVoiceText][4.2.1]
   * [voice.onActionEvent][4.2.2]
+  * [voice.onRequestClose][4.2.3]
+  * [voice.onSelectedIndex][4.2.4]
+  * [voice.onVoiceCommand][4.2.5]
 
 [4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.1-API-%EC%B4%88%EA%B8%B0%ED%99%94
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
@@ -18,6 +21,9 @@
 [4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.2-Voice-API
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
 [4.2.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onActionEvent
+[4.2.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onRequestClose
+[4.2.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onSelectedIndex
+[4.2.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceCommand
 
 [What's New?]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/What's-New%3F
 [1. 개요]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/1.-%EA%B0%9C%EC%9A%94
