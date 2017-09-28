@@ -14,6 +14,12 @@
   * [voice.onRequestClose][4.2.3]
   * [voice.onSelectedIndex][4.2.4]
   * [voice.onVoiceCommand][4.2.5]
+* [4.3 Call API][4.3]
+  * [call.requestCall][4.3.1]
+* [4.4 Vision API][4.4]
+  * [vision.stopFaceAnalysis][4.4.1]
+  * [vision.startFaceAnalysis][4.4.2]
+  * [vision.onFaceAnalysisResult][4.4.3]
 
 [4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.1-API-%EC%B4%88%EA%B8%B0%ED%99%94
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
@@ -24,6 +30,14 @@
 [4.2.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onRequestClose
 [4.2.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onSelectedIndex
 [4.2.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceCommand
+
+[4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
+[4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
+
+[4.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.4-Vision-API
+[4.4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
+[4.4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
 
 [What's New?]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/What's-New%3F
 [1. 개요]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/1.-%EA%B0%9C%EC%9A%94
