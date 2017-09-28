@@ -270,7 +270,7 @@
 <td>12</td>
 <td>계정변경Event 수신</td>
 <td>계정변경 이벤트를 수신한다. </td>
-<td>Web &rarr; Native</td>
+<td>Native &rarr; Web</td>
 </tr>
 </tbody>
 </table>
