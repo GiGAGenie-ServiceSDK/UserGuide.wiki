@@ -1,4 +1,4 @@
-<h2>3.1 API 초기화 (Namespace: gigagenie)</h2>
+<h2>1. API 초기화 (Namespace: gigagenie)</h2>
 <table>
 <thead>
 <tr>
@@ -17,7 +17,7 @@
 </tr>
 </tbody>
 </table>
-<h2>3.2 Voice API 리스트 정보 (Namespace: gigagenie.voice)</h2>
+<h2>2. Voice API 리스트 정보 (Namespace: gigagenie.voice)</h2>
 <table>
 <thead>
 <tr>
@@ -78,7 +78,7 @@
 </tr>
 </tbody>
 </table>
-<h2>3.3 통화 API 리스트 정보 (Namespace: gigagenie.call)</h2>
+<h2>3. 통화 API 리스트 정보 (Namespace: gigagenie.call)</h2>
 <table>
 <thead>
 <tr>
@@ -97,7 +97,7 @@
 </tr>
 </tbody>
 </table>
-<h2>3.4 데이터 관리 (Namespace: gigagenie.appdata)</h2>
+<h2>4. 데이터 관리 (Namespace: gigagenie.appdata)</h2>
 <table>
 <thead>
 <tr>
@@ -146,7 +146,7 @@
 </tr>
 </tbody>
 </table>
-<h2>3.5 G-Box 정보 관리 (Namespace: gigagenie.appinfo)</h2>
+<h2>5. G-Box 정보 관리 (Namespace: gigagenie.appinfo)</h2>
 <table>
 <thead>
 <tr>
@@ -195,7 +195,7 @@
 </tr>
 </tbody>
 </table>
-<h2>3.6 Media API  (Namespace: gigagenie.media)</h2>
+<h2>6. Media API  (Namespace: gigagenie.media)</h2>
 <table>
 <thead>
 <tr>
@@ -227,7 +227,7 @@
 </tbody>
 </table>
 
-<h2>3.7 Payment API  (Namespace: gigagenie.payment)</h2>
+<h2>7. Payment API  (Namespace: gigagenie.payment)</h2>
 <table>
 <thead>
 <tr>
@@ -259,7 +259,7 @@
 </tbody>
 </table>
 
-<h2>3.8 영상인식API (Namespace: gigagenie.vision)</h2>
+<h2>8. 영상인식API (Namespace: gigagenie.vision)</h2>
 <table>
 <thead>
 <tr>
@@ -291,7 +291,7 @@
 </tbody>
 </table>
 
-<h2>3.9 Admin API (Namespace: gigagenie.admin)</h2>
+<h2>9. Admin API (Namespace: gigagenie.admin)</h2>
 <table>
 <thead>
 <tr>
