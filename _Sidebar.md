@@ -12,11 +12,12 @@
   * [voice.getVoiceText][4.2.1]
   * [voice.sendTTS][4.2.2]
   * [voice.onVoiceCommand][4.2.3]
-  * [voice.onSelectedIndex][4.2.4]
-  * [voice.onRequestClose][4.2.5]
-  * [voice.svcFinished][4.2.6]
-  * [voice.onActionEvent][4.2.7]
-  * [voice.stopTTS][4.2.8]
+  * [voice.setKwsVoiceRecv][4.2.4]
+  * [voice.onSelectedIndex][4.2.5]
+  * [voice.onRequestClose][4.2.6]
+  * [voice.svcFinished][4.2.7]
+  * [voice.onActionEvent][4.2.8]
+  * [voice.stopTTS][4.2.9]
 * [4.3 Call API][4.3]
   * [call.requestCall][4.3.1]
 * [4.4 데이터 관리][4.4]
@@ -58,11 +59,12 @@
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
 [4.2.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.sendTTS
 [4.2.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceCommand
-[4.2.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onSelectedIndex
-[4.2.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onRequestClose
-[4.2.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.svcFinished
-[4.2.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onActionEvent
-[4.2.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.stopTTS
+[4.2.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setKwsVoiceRecv
+[4.2.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onSelectedIndex
+[4.2.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onRequestClose
+[4.2.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.svcFinished
+[4.2.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onActionEvent
+[4.2.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.stopTTS
 
 [4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
 [4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
