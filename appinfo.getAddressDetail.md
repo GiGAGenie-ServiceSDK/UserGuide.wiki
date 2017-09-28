@@ -35,13 +35,18 @@
 </ul>
 
 <pre><code>//callback 방식
-var options={};
-options.queryby=”bytelno”
-gigagenie.appinfo.queryAddressBook(options,function(result_cd,result_msg,extra){
+gigagenie.appinfo.getAddress(null,function(result_cd,result_msg,extra){
     if(result_cd===200){
-        console.log(“Address is:”+JSON.stringify(extra.address));
+        var address=extra.address;
+        var subaddress=extra.subaddress;
+        console.log("GiGA Genie Home Address=”+address+” “+subaddress);
+        console.log(“WGS84 X:”+extra.gpsX+” WGS84 Y:”+extra.gpsY);
+        console.log(“GRS80 X:”+extra.posX+” GRS80 Y:”+extra.posY);
+    else if(result_cd===404){
+        var address=extra.address;
+        console.log("Address is not found”);
     } else {
-        console.log("getUserInfo fail.”);
+        console.log("Getting Home Address fail.”);
     }
 });
 </code></pre>
