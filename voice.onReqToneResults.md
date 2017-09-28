@@ -8,7 +8,7 @@
 <p>function setVoiceRecogDomain</p>
 </li>
 <li>
-<p>options는 다음과 같이 설정한다.</p>
+options는 다음과 같이 설정한다.
 <ul>
 <li>
 <p>options.domainCode : Number, Mandatory 다음의 값을 가진다.</p>
@@ -20,7 +20,7 @@
 </li>
 </ul>
 <li>
-<p>result_cd에 다음의 값이 전달된다.</p>
+result_cd에 다음의 값이 전달된다.
 <ul>
 <li>200: 성공</li>
 <li>500: 시스템 에러</li>
