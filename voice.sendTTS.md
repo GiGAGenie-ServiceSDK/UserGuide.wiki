@@ -10,7 +10,7 @@
 <li>
 <p>options 은 다음과 같이 설정한다.</p>
 <ul>
-<li>options.ttstext : String, Mandatory 로 ttstext 를 입력 Text 로 TTS 를 실행한다.
+<li>options.ttstext : String, Mandatory 로 ttstext 를 입력 Text 로 TTS 를 실행한다. ttstext 에 다음의 TAG 를 붙일 수 있다.
 <ul>
 <li>[DS] ~ [/DS] : TAG 사이의 숫자를 끊어 읽는다. 숫자는 기본적으로 붙여서 읽도록 되어 있다.
 <ul>
@@ -38,6 +38,7 @@
 <li>501: KWS(KeyWord Spotting)에 의해 정지됨</li>
 <li>502: 재생 실패</li>
 <li>503: 다른 App에서 TTS 중지 메시지를 보냄(stopTTS에 의한 종료)</li>
+<li>504: mute 상태로 TTS 재생 불가</li>
 </ul>
 <li>
 <p>사용 예</p>
