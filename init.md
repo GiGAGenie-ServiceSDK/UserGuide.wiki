@@ -1,31 +1,25 @@
 # API 초기화
 
-<h2> gigagenie.init </h2>
+<h2> gigagenie.init.onAppStatusChange </h2>
 
-<p>GiGA Genie Service API를 초기화 한다. GiGA Genie Service API를 이용하기 위해서는 API 초기화가 반드시 진행되어야 한다. Init 이 성공하지 않은 경우 다른 API가 호출되지 않으며, 다른 API 호출시 406 오류로 리턴한다.</p>
+<p>어플리케이션이 Pause 되거나 Resume 될 경우에 이벤트를 알려준다. Pause는 사용자가 “기가지니” 등으로 Key Word Spotting을 하거나, 다른 Application(예: 결재 요청)을 호출하게 되면 Pause 가 발생한다. 이후 다시 어플리케이션이 실행되는 상황이 되면 Resume 이벤트가 발생한다. Pause 시에 TTS, 동영상 플래이 등이 중지되므로 Resume 이벤트를 받아서 어플리케이션 실행을 복구해야 한다.</p>
 <ul>
 <li>
-<p>function init(options,callback)</p>
+<p>gigagenie.init.onAppStatusChange 콜백 구현</p>
 </li>
 <li>
-<p>options 은 다음과 같이 설정한다.</p>
+<p>콜백은 function callback(extra) 로 구현해야 하며 extra 는 다음의 int 값이 전달된다.</p>
 <ul>
-<li>options.apikey : String, Mandatory이며 개발자 사이트에서 받은 apikey 를 설정해야 하며, 등록된 apikey가 아닌 경우에는 오류가 발생한다.</li>
-<li>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다.</li>
+<li>extra.changeStatus : Number, Mandatory로 다음의 값을 가진다.</li>
 <ul>
-<li>options.keytype="GBOXCOMM" : G-Box 상용 키</li>
+<li>extra.changeStatus=0: Resume 상태 진입</li>
+<li>extra.changeStatus=1: Pause 상태 진입</li>
 </ul>
-</ul>
-</li>
-<li>
-<p>result_cd 가 200으로 initialization 이 성공하지 않았을 경우 API는 동작하지 않는다. API 사용전에 callback에서 result_cd 가 200으로 리턴했는지 확인해야 한다.</p>
-</li>
-<li>
-<p>result_cd가 200인 경우 다음의 값이 전달된다.</p>
+<li>extra.muteFlag: Number, Mandatory로 다음의 값을 가진다.</li>
 <ul>
-<li>
-<p>extra.sdkversion : String, Mandatory로 이용가이드 버전이 전달된다.</p>
-</li>
+<li>extra.muteFlag=0: unmute 상태 (음악등 재생 가능)</li>
+<li>extra.muteFlag=1: mute 상태 (음악 등 재생 불가)</li>
+</ul>
 </ul>
 </li>
 <li>
@@ -33,23 +27,16 @@
 </li>
 </ul>
 
-<pre><code>//callback 방식
-var options={};
-options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
-options.keytype=&quot;GBOXCOM&quot;;  
-gigagenie.init(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-            console.log(&quot;initialize success&quot;);
-    };
-});
-
-//promise 방식
-var options={};
-options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
-options.keytype=&quot;GBOXEMUL&quot;;
-gigagenie.init(options).then(function(extra){
-    console.log(&quot;initialize success&quot;);
-}).catch(function(result_cd,result_msg,extra){
-    console.log(&quot;initialize fail&quot;);
-})  
+<pre><code>gigagenie.init.onAppStatusChange=function(extra){
+    switch(extra.changeStatus){
+        case 0:
+            //복구에 필요한 코드
+            break;
+        case 1:
+            //Pause 진입
+            break;
+        default:
+            break;
+    }
+};
 </code></pre>
