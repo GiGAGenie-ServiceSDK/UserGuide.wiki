@@ -18,6 +18,12 @@
   * [voice.svcFinished][4.2.7]
   * [voice.onActionEvent][4.2.8]
   * [voice.stopTTS][4.2.9]
+  * [voice.setVoiceFilter][4.2.10]
+  * [voice.resetVoiceFilter][4.2.11]
+  * [voice.onVoiceFilterMsg][4.2.12]
+  * [voice.onReqToneResults][4.2.13]
+  * [voice.setVoiceRecogDomain][4.2.14]
+  * [voice.onVocDomainTimeout][4.2.15]
 * [4.3 Call API][4.3]
   * [call.requestCall][4.3.1]
 * [4.4 데이터 관리][4.4]
@@ -65,6 +71,12 @@
 [4.2.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.svcFinished
 [4.2.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onActionEvent
 [4.2.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.stopTTS
+[4.2.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceFilter
+[4.2.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.resetVoiceFilter
+[4.2.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceFilterMsg
+[4.2.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onReqToneResults
+[4.2.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceRecogDomain
+[4.2.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVocDomainTimeout
 
 [4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
 [4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
