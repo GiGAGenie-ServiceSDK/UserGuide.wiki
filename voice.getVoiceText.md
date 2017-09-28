@@ -14,9 +14,12 @@ TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음
 <li>options.mode : Int, Mandatory 로 음성 인식 결과의 후처리를 설정한다.
 <ul>
 <li>options.mode=0 : 음성인식 결과를 전달한다.
-<li>options.mode=1 : 음성인식 결과를 대화서버로 전달한다.<br>음성인식결과는 undefined로 전달되며, 이후 onActionEvent로 이벤트를 받거나 다른 앱이 실행된다.</li>
-<li>options.mode=2 : 확인에 대한 음성인식을 수행한다. <br>음성인식결과는 undefined로 넘겨지며 이후 onVoiceCommand로 "confirm", "cancel"을 전달한다. 확인으로 해석되지 않는 경우 결과값이 전달되지 않는다.</li>
-<li>options.mode=3 : 번호 선택에 대한 음성인식을 수행한다.<br>음성인식결과는 undefined로 전달되며, 이후 onSelectedNumber에 인식된 번호를 전달된다. 번호가 인식되지 않으면 결과값이 전달되지 않는다.</li>
+<li>options.mode=1 : 음성인식 결과를 대화서버로 전달한다.<br>음성인식결과는 undefined 로 전달되며, 이후, onActionEvent 로 이벤트를 받거나, 다른 앱이 실행된다.</li>
+<li>options.mode=2 : 확인에 대한 음성인식을 수행한다. <br>음성인식결과는 undefined 로 넘겨지며 이후 onVoiceCommand 로 확인에 대한 인식 결과인 “confirm”, “cancel”을 전달한다. 확인으로 해석되지 않는 경우 결과값이 전달되지 않는다. 확인 취소는 다음의 발화에 의해 해석된다.</li>
+<ul>
+<li>확인 : “확인”, “그래”, “응” 으로 발화한 경우이다.</li>
+<li>취소: “취소”, “아니”, “아니요”로 발화한 경우이다. <br>번호 선택에 대한 음성인식결과는 undefined으로 넘겨지며 이후 onSelectedNumber에 인식된 번호를 전달된다. 번호가 인식되지 않으면 결과값이 전달되지 않는다. 번호는 1-6번까지만 전달된다.</li>
+</ul>
 </ul>
 <li>options.voicemsg : String, Optional으로 voicemsg 내용을 TTS로 재생한 후 음성 인식을 시작한다.</li>
 </ul>
@@ -26,10 +29,11 @@ TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음
 <p>result_cd 에 다음의 값이 전달된다.</p>
 <ul>
 <li>200: 음성인식 성공, extra.voicetext에 인식된 결과가 전달된다.</li>
-<li>500: Timeout 발생 등으로 음성 인식 실패, extra.voicetext에는 "ASR session timeout" 가 전달된다.</li>
+<li>500: Timeout 발생 등으로 음성 인식 실패, extra.voicetext에는 “ASR session timeout” 가 전달된다</li>
 <li>501: KWS(KeyWord Spotting)에 의해 정지됨</li>
 <li>502: 재생 실패</li>
 <li>503: stopTTS에 의한 TTS 종료</li>
+<li>504: mute 상태로 TTS 재생 불가</li>
 </ul>
 <li>
 <p>extra 값에 다음이 설정되어 전달된다.</p>
