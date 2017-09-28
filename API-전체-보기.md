@@ -288,7 +288,10 @@
 <tr>
 <td>1</td>
 <td>Mute 이벤트</td>
-<td>Mute/unMute 해제 이벤트 전달 **(Mandatory)**</td>
+<td>Mute/unMute 해제 이벤트 전달 
+
+**(Mandatory)**
+</td>
 <td>Native &rarr; Web</td>
 </tr>
 <tr>
