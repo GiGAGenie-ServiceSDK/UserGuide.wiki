@@ -32,23 +32,11 @@
 </li>
 </ul>
 
-<pre><code>//callback 방식
-var options={};
-options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
-options.keytype=&quot;GBOXCOM&quot;;  
-gigagenie.init(options,function(result_cd,result_msg,extra){
+<pre><code>var options={};
+options.flag=1;
+gigagenie.voice.setKwsVoiceRecv (options,function(result_cd,result_msg,extra){
     if(result_cd===200){
-        console.log(&quot;initialize success&quot;);
+        console.log("setKwsVoiceRecv success”);
     };
 });
-
-//promise 방식
-var options={};
-options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
-options.keytype=&quot;GBOXEMUL&quot;;
-gigagenie.init(options).then(function(extra){
-    console.log(&quot;initialize success&quot;);
-}).catch(function(result_cd,result_msg,extra){
-    console.log(&quot;initialize fail&quot;);
-})  
 </code></pre>
