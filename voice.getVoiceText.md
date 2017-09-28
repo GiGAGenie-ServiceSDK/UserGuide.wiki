@@ -1,0 +1,65 @@
+#음성 인식 API
+
+<h2> gigagenie.voice.getVoiceText </h2>
+
+<p>사용자에게 음성 안내 후 음성 인식을 한다. TTS 출력 중에 stopTTS를 수신하면
+TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음성인식을 종료할 수 없다. (Timeout으로 처리)</p>
+<ul>
+<li>
+<p>function getVoiceText(options,callback)</p>
+</li>
+<li>
+<p>options 은 다음과 같이 설정한다.</p>
+<ul>
+<li>options.mode : Int, Mandatory 로 음성 인식 결과의 후처리를 설정한다.
+<ul>
+<li>options.mode=0 : 음성인식 결과를 전달한다.
+<li>options.mode=1 : 음성인식 결과를 대화서버로 전달한다.<br>음성인식결과는 undefined로 전달되며, 이후 onActionEvent로 이벤트를 받거나 다른 앱이 실행된다.</li>
+<li>options.mode=2 : 확인에 대한 음성인식을 수행한다. <br>음성인식결과는 undefined로 넘겨지며 이후 onVoiceCommand로 "confirm", "cancel"을 전달한다. 확인으로 해석되지 않는 경우 결과값이 전달되지 않는다.</li>
+<li>options.mode=3 : 번호 선택에 대한 음성인식을 수행한다.<br>음성인식결과는 undefined로 전달되며, 이후 onSelectedNumber에 인식된 번호를 전달된다. 번호가 인식되지 않으면 결과값이 전달되지 않는다.</li>
+</ul>
+<li>options.voicemsg : String, Optional으로 voicemsg 내용을 TTS로 재생한 후 음성 인식을 시작한다.</li>
+</ul>
+</ul>
+<ul>
+<li>
+<p>result_cd 에 다음의 값이 전달된다.</p>
+<ul>
+<li>200: 음성인식 성공, extra.voicetext에 인식된 결과가 전달된다.</li>
+<li>500: Timeout 발생 등으로 음성 인식 실패, extra.voicetext에는 "ASR session timeout" 가 전달된다.</li>
+<li>501: KWS(KeyWord Spotting)에 의해 정지됨</li>
+<li>502: 재생 실패</li>
+<li>503: stopTTS에 의한 TTS 종료</li>
+</ul>
+<li>
+<p>extra 값에 다음이 설정되어 전달된다.</p>
+<ul>
+<li>extra.voicetext : String, Mandatory 로 음성인식된 Text 가 전달된다.</li>
+</ul>
+</li>
+<li>
+<p>사용 예</p>
+</li>
+</ul>
+
+<pre><code>//callback 방식으로, 즉시 음성 인식을 할 경우
+gigagenie.voice.getVoiceText(null,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        console.log(&quot;Received Text is &quot;+extra.voicetext);
+    };
+});
+//callback 방식으로, TTS로 재생한 후 음성 인식을 할 경우
+var options={};
+options.voicemsg=&quot;생년월일을 말해 주세요&quot;
+gigagenie.voice.getVoiceText(options,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        console.log(&quot;Received Text is &quot;+extra.voicetext);
+    };
+});
+//promise 방식
+gigagenie.voice.getVoiceText(null).then(function(extra){
+    console.log(&quot;Received Text is &quot;+extra.voicetext);
+}).catch(function(result_cd,result_msg,extra){
+//
+})
+</code></pre>
