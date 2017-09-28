@@ -1,0 +1,34 @@
+# TTS 중단 API 
+
+<h2> gigagenie.voice.stopTTS </h2>
+
+<p>TTS를 중단한다. 4.2.2 TTS API에만 적용된다.</p>
+<ul>
+<li>
+<p>function stopTTS(options,callback)</p>
+</li>
+<li>
+<p>options 은 null 이다.</p>
+</li>
+<li>
+<p>extra 값은 null 이다.</p>
+</li>
+<p>result_cd에 다음의 값이 전달된다.
+<ul>
+<li>200 : 중단 성공</li>
+<li>500 : 실행 오류</li>
+</ul>
+<li>
+<p>사용 예</p>
+</li>
+</ul>
+
+<pre><code>//callback 방식
+gigagenie.voice.stopTTS(null,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        //do next action
+    } else {
+        //result_cd, result_msg 오류 전달
+    };
+});
+</code></pre>
