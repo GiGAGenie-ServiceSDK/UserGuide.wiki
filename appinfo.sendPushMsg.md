@@ -1,0 +1,60 @@
+# Push 보내기 API
+
+<h2> gigagenie.appinfo.sendPushMsg </h2>
+
+<p>해당 GiGA Genie 에 등록된 GiGA Genie Companion App 에 Push 메시지를 보낸다.
+Push 메시지는 모바일 단말에 푸시 팝업이 보여지며 해당 팝업 클릭시 해당
+msg(URL)로 모바일 단말의 웹브라우저를 실행시킨다.</p>
+<ul>
+<li>
+<p>function sendPushMsg(options,callback)</p>
+</li>
+<li>
+<p>options 은 다음과 같다.</p>
+<ul>
+<li>options.target : String, Mandatory 로 다음을 설정한다.<ul>
+<li>COMP_APP: 해당 G-Box 에 연계된 Companion App 을 타겟으로 한다.</li>
+</ul>
+</li>
+<li>options.msgtype: String, Mandatory 로 다음을 설정한다.<ul>
+<li>EXEC_WEB : Web Browser 의 URL 에 해당 msg 를 전달-실행한다.</li>
+</ul>
+</li>
+<li>options.msg : String, Mandatory 로 보내고자 하는 msg 이다.</li>
+</ul>
+</li>
+<li>
+<p>result_cd 는 다음과 같이 정의된다.</p>
+<ul>
+<li>200: 성공</li>
+<li>500: 시스템 Error</li>
+</ul>
+</li>
+<li>
+<p>사용 예</p>
+</li>
+</ul>
+</blockquote>
+<pre><code>//callback 방식
+var options={};
+options.target=’COMP_APP’;
+options.msgtype=’EXEC_WEB’;
+options.msg=’http://hello.world/hello?msg=world’;
+gigagenie.appinfo.sendPushMsg(options,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        console.log(&quot;Sending Push msg to companion app is Success&quot;);
+    } else {
+        console.log(&quot;Sending Push msg to companion app Set is fail.&quot;);
+    }
+});
+//promise 방식
+var options={};
+options.target=’COMP_APP’;
+options.msgtype=’EXEC_WEB’;
+options.msg=’http://hello.world/hello?msg=world’;
+gigagenie.appinfo. sendPushMsg (options).then(function(extra){
+        console.log(&quot;Sending Push msg to companion app is Success&quot;);
+}).catch(function(result_cd,result_msg,extra){
+        console.log(&quot;Sending Push msg to companion app Set is fail.&quot;);
+})
+</code></pre>
