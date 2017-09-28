@@ -6,6 +6,7 @@
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
 * [4.1 API 초기화][4.1]
   * [gigagenie.init][4.1.1]
+  * [gigagenie.init.changeContainerId][4.1.2]
 * [4.2 Voice API][4.2]
   * [voice.getVoiceText][4.2.1]
   * [voice.sendTTS][4.2.2]
