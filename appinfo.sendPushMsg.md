@@ -18,9 +18,13 @@ msg(URL)로 모바일 단말의 웹브라우저를 실행시킨다.</p>
 </li>
 <li>options.msgtype: String, Mandatory 로 다음을 설정한다.<ul>
 <li>EXEC_WEB : Web Browser 의 URL 에 해당 msg 를 전달-실행한다.</li>
+<li>EXEC_CALL : 모바일 통화연결 요청 Push 를 전송한다.</li>
+<li>EXEC_TONE : 화자식별/ 등록 요청한다. </li>
+<li>EXEC_AGREE: 기가지니 홈 화면으로 이동하는 Push를 보낸다. </li>
 </ul>
 </li>
-<li>options.msg : String, Mandatory 로 보내고자 하는 msg 이다.</li>
+<li>options.msg : String, Mandatory로 보내고자 하는 msg이다. EXEC_WEB 의 경우 web url 을, EXEC_CALL 의 경우 통화에 설정할 전화번호를 설정한다.</li>
+<li>options.popuptext : String, Optional 로 팝업 문구이다. (android만 적용됨), null일 경우 Default 메시지가 전달된다.</li>
 </ul>
 </li>
 <li>
