@@ -1,0 +1,50 @@
+# OTV 결제 사용자 확인
+
+<h2>gigagenie.payment.otvCheckUser</h2>
+
+<p>OTV 결제를 위한 사용자 인증 및 상태체크를 요청한다. 결제 이용 가능 사용자가 아닌 경우 가입 단계를 진행한다.</p>
+<ul>
+<li>
+<p>function otvCheckUser(options,callback)</p>
+</li>
+<li>
+<p>options 은 다음과 같이 설정한다.</p>
+<ul>
+<li>options.homeShoppingCode : String, Mandatory제휴사 코드</li>
+<li>options.payOption: Number, Mandatory 인증방법(1: 리모콘, 2: 음성)</li>
+<li>options.packageName: String, Mandatory 제휴사 패키지 이름</li>
+</ul>
+</li>
+<li>
+<p>result_cd 는 다음과 같이 정의된다.</p>
+<ul>
+<li>200: 성공</li>
+<li>409 : OTV 결제 사용자 확인 요청중임</li>
+<li>500: 시스템 Error</li>
+</ul>
+</li>
+<li>
+<p>extra값은 200일 경우 다음이 전달된다.</p>
+<ul>
+<li>extra.authResult: String 으로 인증 결과가 전달된다.</li>
+</ul>
+</li>
+<li>
+<p>사용 예 </p>
+</li>
+</ul>
+<pre><code>//callback 방식
+var options={};
+options.homeShoppingCode=’1111111111’;
+options.payOption=2;
+options.packageName=’aksdnalsd’;
+gigagenie.payment.otvCheckUser(options,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        if(extra.authResult==’Success’){
+            console.log(‘User Can Pay..’);
+        }
+    } else {
+        console.log("setAudioRecog Fail”);
+    }
+});
+</code></pre>
