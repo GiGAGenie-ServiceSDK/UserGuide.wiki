@@ -1,4 +1,4 @@
-# API 초기화
+# Application Pause/Resume Event API
 
 <h2> gigagenie.init.onAppStatusChange </h2>
 
