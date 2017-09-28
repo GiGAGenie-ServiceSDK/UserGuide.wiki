@@ -48,36 +48,79 @@
 </tr>
 <tr>
 <td>4</td>
+<td>음성 명령 수신 설정</td>
+<td>KWS 이후 번호 선택과 확인/취소 등을 웹에 전달하도록 설정한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>5</td>
 <td>음성 선택 번호 수신</td>
 <td>사용자가 특정 번호를 발화하면 발화된 번호를 수신한다.</td>
 <td>Native &rarr; Web</td>
 </tr>
 <tr>
-<td>5</td>
+<td>6</td>
 <td>서비스 종료 요청 수신</td>
 <td>음성명령(종료), 리모컨 나가기 키 수신 시 서비스 종료 요청을 전달한다.</td>
 <td>Native &rarr; Web</td>
 </tr>
 <tr>
-<td>6</td>
+<td>7</td>
 <td>서비스 종료처리 완료</td>
 <td>서비스 종료 요청에 대한 내부 종료 처리가 완료되었음을 알린다.</td>
 <td>Web &rarr; Native</td>
 </tr>
 <tr>
-<td>7</td>
+<td>8</td>
 <td>Action 수신</td>
 <td>대화에서 현재 실행중인 앱의 ActionCode (대화 SDK: Intent명) 수신시 해당 Action 을 전달한다.</td>
 <td>Native &rarr; Web</td>
 </tr>
 <tr>
-<td>8</td>
+<td>9</td>
 <td>TTS 중단</td>
 <td>TTS를 중단한다.</td>
 <td>Web &rarr; Native</td>
 </tr>
+<tr>
+<td>10</td>
+<td>음성 필터 설정</td>
+<td>Keyword Spotting(예: 기가지니), 이후 발화 내용 중 App에서 Catch하고자 하는 단어를 설정한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>11</td>
+<td>음성 필터 삭제</td>
+<td>음성 필터 설정을 제거한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>12</td>
+<td>음성 필터 결과 수신</td>
+<td>음성 필터에 설정한 단어가 발화 내용에 포함될 경우 콜백으로 전달한다.</td>
+<td>Native &rarr; Web</td>
+</tr>
+<tr>
+<td>13</td>
+<td>화자식별 목소리 등록 수신</td>
+<td>화자식별/인증 목소리 등록 결과를 수신한다.</td>
+<td>Native &rarr; Web</td>
+</tr>
+<tr>
+<td>14</td>
+<td>음성인식 도메인 설정</td>
+<td>음성인식 도메인을 설정한다.</td>
+<td>Native &rarr; Web</td>
+</tr>
+<tr>
+<td>15</td>
+<td>도메인설정 타임아웃 수신</td>
+<td>도메인 설정 타임아웃 이벤트를 수신한다.</td>
+<td>Native &rarr; Web</td>
+</tr>
 </tbody>
 </table>
+
 <h2>3. 통화 API 리스트 정보 (Namespace: gigagenie.call)</h2>
 <table>
 <thead>
@@ -193,6 +236,42 @@
 <td>Screen 이용이 제한되는지 조회한다.</td>
 <td>Web &rarr; Native</td>
 </tr>
+<tr>
+<td>7</td>
+<td>우리집 주소 조회</td>
+<td>Companion App 에서 설정한 우리집 주소를 조회한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>8</td>
+<td>User 정보 조회</td>
+<td>ContainerID에 대한 User 정보를 조회한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>9</td>
+<td>User 설정 정보 조회</td>
+<td>사용자가 설정한 정보를 조회한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>10</td>
+<td>주소록 조회</td>
+<td>간편송금등을 위한 주소록을 조회한다.</td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>11</td>
+<td>상세주소 조회</td>
+<td>Companion App 에서 설정한 우리집 상세 주소를 조회한다. </td>
+<td>Web &rarr; Native</td>
+</tr>
+<tr>
+<td>12</td>
+<td>계정변경Event 수신</td>
+<td>계정변경 이벤트를 수신한다. </td>
+<td>Web &rarr; Native</td>
+</tr>
 </tbody>
 </table>
 <h2>6. Media API  (Namespace: gigagenie.media)</h2>
@@ -209,7 +288,7 @@
 <tr>
 <td>1</td>
 <td>Mute 이벤트</td>
-<td>Mute/unMute 해제 이벤트 전달 (Mandatory)</td>
+<td>Mute/unMute 해제 이벤트 전달 **(Mandatory)**</td>
 <td>Native &rarr; Web</td>
 </tr>
 <tr>
