@@ -40,8 +40,16 @@
   * [appinfo.delAuthKey][4.5.4]
   * [appinfo.sendPushMsg][4.5.5]
   * [appinfo.getScreenLimit][4.5.6]
+  * [appinfo.getAddress][4.5.7]
+  * [appinfo.getUserInfo][4.5.8]
+  * [appinfo.getUserSetInfo][4.5.9]
+  * [appinfo.queryAddressBook][4.5.10]
+  * [appinfo.getAddressDetail][4.5.11]
+  * [appinfo.onChangeUser][4.5.12]
 * [4.6 Media API][4.6]
   * [media.onMuteRequest][4.6.1]
+  * [media.showSoftKeyboard][4.6.2]
+  * [media.onRemoteKeyEvent][4.6.3]
 * [4.7 Payment API][4.7]
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
@@ -96,9 +104,17 @@
 [4.5.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.delAuthKey
 [4.5.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.sendPushMsg
 [4.5.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getScreenLimit
+[4.5.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAddress
+[4.5.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getUserInfo
+[4.5.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getUserSetInfo
+[4.5.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.queryAddressBook
+[4.5.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAddressDetail
+[4.5.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.onChangeUser
 
 [4.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.6-Media-API
 [4.6.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onMuteRequest
+[4.6.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard
+[4.6.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onRemoteKeyEvent
 
 [4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
