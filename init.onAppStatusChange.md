@@ -19,7 +19,9 @@ extra.changeStatus=0: Resume 상태 진입
 extra.changeStatus=1: Pause 상태 진입
 </li>
 </ul>
-<li>extra.muteFlag: Number, Mandatory로 다음의 값을 가진다.</li>
+<li>
+<p>extra.muteFlag: Number, Mandatory로 다음의 값을 가진다.</p>
+</li>
 <ul>
 <li>
 extra.muteFlag=0: unmute 상태 (음악등 재생 가능)
