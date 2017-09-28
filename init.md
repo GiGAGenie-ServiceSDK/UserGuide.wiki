@@ -12,6 +12,8 @@
 <ul>
 <li>
 <p>options.apikey : String, Mandatory이며 개발자 사이트에서 받은 apikey 를 설정해야 하며, 등록된 apikey가 아닌 경우에는 오류가 발생한다.</p>
+</li>
+<li>
 <p>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다.</p>
 <ul>
 <li>
