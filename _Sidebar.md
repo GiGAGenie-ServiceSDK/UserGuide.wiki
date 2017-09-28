@@ -16,10 +16,24 @@
   * [voice.onVoiceCommand][4.2.5]
 * [4.3 Call API][4.3]
   * [call.requestCall][4.3.1]
-* [4.4 Vision API][4.4]
-  * [vision.stopFaceAnalysis][4.4.1]
-  * [vision.startFaceAnalysis][4.4.2]
-  * [vision.onFaceAnalysisResult][4.4.3]
+* [4.4 데이터 관리][4.4]
+  * [appdata.createNameSpace][4.4.1]
+  * [appdata.destroyNameSpace][4.4.2]
+  * [appdata.getKeyData][4.4.3]
+  * [appdata.setKeyData][4.4.4]
+  * [appdata.delKeyData][4.4.5]
+  * [appdata.findKeys][4.4.6]
+* [4.5 G-Box 정보 관리 API][4.5]
+  * [appinfo.getContainerId][4.5.1]
+  * [appinfo.getAuthKey][4.5.2]
+  * [appinfo.setAuthKey][4.5.3]
+  * [appinfo.delAuthKey][4.5.4]
+  * [appinfo.sendPushMsg][4.5.5]
+  * [appinfo.getScreenLimit][4.5.6]
+* [4.8 Vision API][4.8]
+  * [vision.stopFaceAnalysis][4.8.1]
+  * [vision.startFaceAnalysis][4.8.2]
+  * [vision.onFaceAnalysisResult][4.8.3]
 
 [4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.1-API-%EC%B4%88%EA%B8%B0%ED%99%94
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
@@ -34,10 +48,26 @@
 [4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
 [4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
 
-[4.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.4-Vision-API
-[4.4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
-[4.4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
-[4.4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
+[4.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B4%80%EB%A6%AC-API
+[4.4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.createNameSpace
+[4.4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.destroyNameSpace
+[4.4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.getKeyData
+[4.4.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.setKeyData
+[4.4.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.delKeyData
+[4.4.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.findKeys
+
+[4.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.5-G-Box-%EC%A0%95%EB%B3%B4-%EA%B4%80%EB%A6%AC-API
+[4.5.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getContainerId
+[4.5.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAuthKey
+[4.5.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.setAuthKey
+[4.5.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.delAuthKey
+[4.5.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.sendPushMsg
+[4.5.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getScreenLimit
+
+[4.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.8-Vision-API
+[4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
+[4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.8.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
 
 [What's New?]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/What's-New%3F
 [1. 개요]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/1.-%EA%B0%9C%EC%9A%94
