@@ -2,7 +2,7 @@
 
 <h2> gigagenie.init </h2>
 
-<p>GiGA Genie Service API를 초기화 한다. GiGA Genie Service API를 이용하기 위해서는 API 초기화가 반드시 진행되어야 한다.</p>
+<p>GiGA Genie Service API를 초기화 한다. GiGA Genie Service API를 이용하기 위해서는 API 초기화가 반드시 진행되어야 한다. Init 이 성공하지 않은 경우 다른 API가 호출되지 않으며, 다른 API 호출시 406 오류로 리턴한다.</p>
 <ul>
 <li>
 <p>function init(options,callback)</p>
@@ -11,17 +11,23 @@
 <p>options 은 다음과 같이 설정한다.</p>
 <ul>
 <li>options.apikey : String, Mandatory이며 개발자 사이트에서 받은 apikey 를 설정해야 하며, 등록된 apikey가 아닌 경우에는 오류가 발생한다.</li>
-<li>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다. (이용가이드 V1.0 에서는 GBOXCOMM 만 지원)<ul>
+<li>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다.
+<ul>
 <li>options.keytype="GBOXCOMM" : G-Box 상용 키</li>
 </ul>
 </li>
 </ul>
 </li>
 <li>
-<p>extra 값은 null 이다.</p>
+<p>result_cd 가 200으로 initialization 이 성공하지 않았을 경우 API는 동작하지 않는다. API 사용전에 callback에서 result_cd 가 200으로 리턴했는지 확인해야 한다.</p>
 </li>
 <li>
-<p>result_cd 가 200 으로 initialization 이 성공하지 않았을 경우 API 는 동작하지 않는다. API 사용전에 callback 에서 result_cd 가 200 으로 리턴했는지 확인해야 한다.</p>
+<p>result_cd가 200인 경우 다음의 값이 전달된다.</p>
+<ul>
+<li>
+<p>extra.sdkversion : String, Mandatory로 이용가이드 버전이 전달된다.</p>
+</li>
+</ul>
 </li>
 <li>
 <p>사용 예 </p>
