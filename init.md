@@ -15,7 +15,6 @@
 <ul>
 <li>options.keytype="GBOXCOMM" : G-Box 상용 키</li>
 </ul>
-</li>
 </ul>
 </li>
 <li>
