@@ -16,6 +16,9 @@
 [5. 참고사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/5.-%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD
 
 **<h2>개발자모드 설정 방법</h2>**
+
+※ 개발자 모드는 BaseURLTB 로 연결됩니다. (개발자 모드를 해제하면 BaseURL 로 연결됩니다.)
+
 1. 기가지니 개발자센터에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
@@ -41,4 +44,7 @@
 
     ![developermode_page](https://user-images.githubusercontent.com/32326946/30946655-3c9061f4-a440-11e7-9d6c-88a70a909f3e.png)
 
+6. 개발자 모드를 해제하고 싶다면? 개발자 모드 해제 버튼을 눌러주세요.  
+
+    ![developermode_release](https://user-images.githubusercontent.com/32326946/30959727-fe2b348e-a47b-11e7-8bb7-d85fe1233a50.png)
 
