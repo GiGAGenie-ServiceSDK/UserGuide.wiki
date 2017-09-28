@@ -20,7 +20,7 @@ options는 다음과 같이 설정한다.
 </li>
 </ul>
 <li>
-result_cd에 다음의 값이 전달된다.
+<p>result_cd에 다음의 값이 전달된다.</p>
 <ul>
 <li>200: 성공</li>
 <li>500: 시스템 에러</li>
