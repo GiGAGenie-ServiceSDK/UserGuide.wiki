@@ -1,14 +1,31 @@
-# 도메인 설정 타임아웃 Event API
+# 음성인식 도메인 설정 API
 
-<h2> gigagenie.voice.onVocDomainTimeout </h2>
+<h2> gigagenie.voice.setVoiceRecogDomain </h2>
 
-<p>4.2.14 setVoiceRecogDomain 에서 공통 도메인 이외의 도메인 설정에 대한 유효 시간이 만료 되었음을 알려주는 이벤트이다. 공통 도메인 설정의 경우 타임아웃이벤트가 발생하지 않는다.</p>
+<p>기가지니의 음성인식을 위한 도메인을 설정한다. 앱이 다시 시작되거나, 로드되는 페이지가 바뀔 경우 그리고 5분이 지나면 공통으로 초기화 된다. 특정 시간이 지나서 초기화 되는 경우 4.2.15 onVocDomainTimeout 이 발생한다.</p>
 <ul>
 <li>
-<p>gigagenie.voice.onVocDomainTimeout 콜백 구현</p>
+<p>function setVoiceRecogDomain</p>
 </li>
 <li>
-<p>콜백은 function callback(extra) 로 extra.flag 이 boolean으로 true가 전달된다.</p>
+options는 다음과 같이 설정한다.
+<ul>
+<li>
+<p>options.domainCode : Number, Mandatory 다음의 값을 가진다.</p>
+<ul>
+<li>options.domainCode = 0 : 공통</li>
+<li>options.domainCode = 1 : 금융</li>
+<li>options.domainCode = 2 : 비밀번호</li>
+</ul>
+</li>
+</ul>
+<li>
+<p>result_cd에 다음의 값이 전달된다.</p>
+<ul>
+<li>200: 성공</li>
+<li>500: 시스템 에러</li>
+</ul>
+</li>
 </li>
 <li>
 <p>사용 예 </p>
@@ -16,7 +33,11 @@
 </ul>
 
 <pre><code>//callback 방식
-gigagenie.voice.onVocDomainTimeout=function(extra){
-    console.log("onVocDomainTimeout Occurred");
+var options={};
+options.domainCode=1;
+gigagenie.voice.setVoiceRecogDomain(options,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        console.log("Keyword setting is success.");
+    };
 });
 </code></pre>
