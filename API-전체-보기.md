@@ -1,4 +1,5 @@
 <h2>1. API 초기화 (Namespace: gigagenie)</h2>
+
 |순번|서비스명|설명|비고|바로가기|
 |:----:|:--------:|----------|:-----:|:-----:|
 |1|API 초기화| GiGA Genie Service API 를 초기화 한다. | Web &rarr; Native | [gigagenie.init][4.1.1] |
