@@ -15,6 +15,8 @@ actionpath 및 parameter 가 전달된다.</p>
 <ul>
 <li>actioncode : 발화 Intent 와 동일</li>
 <li>actionpath : 등록한 이동 Path</li>
+<li>voiceid : 화자인식된 ContainerID 값(인식 안된 경우 “UNKNOWN”, 화자식별등록이 안되어 있으면 “NONE” 전달)</li>
+<li>uword : 발화한 문구</li>
 <li>parameter : 대화서버에서 전달하는 parameter JSON 값</li>
 </ul>
 </li>
