@@ -1,0 +1,65 @@
+# TTS API
+
+<h2> gigagenie.voice.sendTTS</h2>
+
+<p>입력 Text 를 사용자에게 음성으로 전달한다. stopTTS API에 의해서 중지된다.</p>
+<ul>
+<li>
+<p>function sendTTS(options,callback)</p>
+</li>
+<li>
+<p>options 은 다음과 같이 설정한다.</p>
+<ul>
+<li>options.ttstext : String, Mandatory 로 ttstext 를 입력 Text 로 TTS 를 실행한다.
+<ul>
+<li>[DS] ~ [/DS] : TAG 사이의 숫자를 끊어 읽는다. 숫자는 기본적으로 붙여서 읽도록 되어 있다.
+<ul>
+<li>예: [DS]1234[/DS]는 "일이삼사"로, 1234는 "천이백삼십사"로 플레이한다.</li>
+</ul>
+<li>[IS] ~ [/IS] : TAG 사이의 알파벳, 숫자 등을 끊어 읽는다.
+<ul>
+<li>예: [IS]name[/IS] 는 '엔에이엠이'로 name은 "네임"으로 플레이한다.</li>
+</ul>
+<li>[P1] : 100ms의 묵음을 삽입한다.</li>
+<li>[P2] : 200ms의 묵음을 삽입한다.</li>
+<li>[P3] : 300ms의 묵음을 삽입한다.</li>
+</ul>
+</ul>
+</li>
+<li>
+<p>extra 값은 null 이다.</p>
+</li>
+<ul>
+<li>
+<p>result_cd 에 다음의 값이 전달된다.</p>
+<ul>
+<li>200: TTS 재생 성공</li>
+<li>409: sendTTS로 TTS 재생중임</li>
+<li>501: KWS(KeyWord Spotting)에 의해 정지됨</li>
+<li>502: 재생 실패</li>
+<li>503: 다른 App에서 TTS 중지 메시지를 보냄(stopTTS에 의한 종료)</li>
+</ul>
+<li>
+<p>사용 예</p>
+</li>
+</ul>
+
+<pre><code>//callback 방식
+var options={};
+options.ttstext=&quot;안녕기가지니&quot;
+gigagenie.voice.sendTTS(options,function(result_cd,result_msg,extra){
+    if(result_cd===200){
+        //do next action
+    } else {
+        //extra.reason 에 voice 오류 전달.
+    };
+});
+//promise 방식
+var options={};
+options.ttstext=&quot;안녕기가지니&quot;
+gigagenie.voice.sendTTS(options).then(function(extra){
+    //do next action
+}).catch(function(result_cd,result_msg,extra){
+    //extra.reason 에 voice 오류 전달.
+})
+</code></pre>
