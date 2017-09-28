@@ -2,7 +2,7 @@
 
 <h2> gigagenie.voice.stopTTS </h2>
 
-<p>TTS를 중단한다. 4.2.2 TTS API에만 적용된다.</p>
+<p>TTS 를 중단한다. 음성인식도 중지된다.</p>
 <ul>
 <li>
 <p>function stopTTS(options,callback)</p>
@@ -16,6 +16,7 @@
 <p>result_cd에 다음의 값이 전달된다.
 <ul>
 <li>200 : 중단 성공</li>
+<li>404 : TTS, 음성인식 실행중이 아님</li>
 <li>500 : 실행 오류</li>
 </ul>
 <li>
