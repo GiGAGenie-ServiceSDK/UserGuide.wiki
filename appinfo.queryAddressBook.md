@@ -53,7 +53,7 @@ gigagenie.appinfo.queryAddressBook(options,function(result_cd,result_msg,extra){
     if(result_cd===200){
         console.log(“Address is:”+JSON.stringify(extra.address));
     } else {
-    console.log("getUserInfo fail.”);
-}
+        console.log("getUserInfo fail.”);
+    }
 });
 </code></pre>
