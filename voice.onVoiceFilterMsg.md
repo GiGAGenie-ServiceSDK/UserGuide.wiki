@@ -1,6 +1,6 @@
 # 음성 필터 결과 수신 API
 
-<h2> gigagenie.voice.resetVoiceFilter </h2>
+<h2> gigagenie.voice.onVoiceFilterMsg</h2>
 
 <p>등록된 Keyword에 대한 수신 Event 이다. Keyword는 Keyword 설정 API를 통해 등록된 값이다. 권한을 가진 appid만 호출 가능하다.</p>
 <ul>
