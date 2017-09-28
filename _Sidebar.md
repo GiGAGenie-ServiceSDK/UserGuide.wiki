@@ -1,11 +1,4 @@
 # UserGuide
-* [What's New?][What's New?]
-* [1. 개요][1. 개요]
-* [2. 일반사항][2. 일반사항]
-* [3. Namespace별 서비스 제공 목록][3. Namespace별 서비스 제공 목록]
-* [4. API설명][4. API설명]
-* [5. 참고사항][5. 참고사항]
-
 * [4.1 API 초기화][4.1]
   * [gigagenie.init][4.1.1]
 * [4.2 Voice API][4.2]
