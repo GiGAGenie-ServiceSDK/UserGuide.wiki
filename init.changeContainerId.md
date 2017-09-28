@@ -1,4 +1,4 @@
-# API 초기화
+# 화자인식된 ContainerId로 변경
 
 <h2> gigagenie.init.changeContainerId</h2>
 
