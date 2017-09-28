@@ -24,12 +24,6 @@
 </ul>
 </li>
 <li>
-<p>extra 값에 다음이 설정되어 전달된다.</p>
-<ul>
-<li>extra.data : String, Mandatory 로 key 에 대한 text 데이터가 전달된다.</li>
-</ul>
-</li>
-<li>
 <p>사용 예</p>
 </li>
 </ul>
