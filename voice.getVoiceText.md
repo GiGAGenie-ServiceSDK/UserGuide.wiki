@@ -1,4 +1,4 @@
-#음성 인식 API
+# 음성 인식 API
 
 <h2> gigagenie.voice.getVoiceText </h2>
 
