@@ -7,6 +7,7 @@
 * [4.1 API 초기화][4.1]
   * [gigagenie.init][4.1.1]
   * [gigagenie.init.changeContainerId][4.1.2]
+  * [gigagenie.init.onAppStatusChange][4.1.3]
 * [4.2 Voice API][4.2]
   * [voice.getVoiceText][4.2.1]
   * [voice.sendTTS][4.2.2]
@@ -51,6 +52,7 @@
 [4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.1-API-%EC%B4%88%EA%B8%B0%ED%99%94
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
 [4.1.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.changeContainerId
+[4.1.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onAppStatusChange
 
 [4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.2-Voice-API
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
