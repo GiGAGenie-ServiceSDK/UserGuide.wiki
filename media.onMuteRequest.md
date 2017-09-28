@@ -2,8 +2,7 @@
 
 <h2>gigagenie.media.onMuteRequest</h2>
 
-<p>G-Box의 복합 상황에서 ContainerApp에 Mute 요청 이벤트 수신하는 콜배기다. G-Box 복합 상황은 ContainerApp에서 준수해야 되는 사항으로 HTML에서
-동영상, 오디오 플레이 시에 onMuteRequest 이벤트를 수신하여 동영상, 오디오의 음성을 Off 해야 한다. (강제 사항으로, App 차단 가능함)</p>
+<p>G-Box 의 복합 상황에서 ContainerApp에 Mute 요청 이벤트 수신하는 콜백이다. G-Box 복합 상황은 ContainerApp 에서 준수해야 되는 사항으로 HTML에서 동영상, 오디오 플레이시에 onMuteRequest 이벤트를 수신하여 동영상, 오디오의 음성을 Off 해야 한다. (강제 사항으로, App 차단 가능함)</p>
 <ul>
 <li>
 <p>gigagenie.media.onMuteRequest</p>
