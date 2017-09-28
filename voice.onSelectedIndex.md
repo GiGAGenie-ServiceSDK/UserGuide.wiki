@@ -2,7 +2,7 @@
 
 <h2> gigagenie.voice.onSelectedIndex</h2>
 
-<p>선택 가능한 UI 상에서 사용자가 음성으로 선택한 번호 전달</p>
+<p>4.2.4 의 음성 선택번호 수신 설정 API 호출에 따라 사용자가 KWS 이후 발화한 번호 정보를 전달한다. 번호는 1-6번까지만 인식 가능하다.</p>
 <ul>
 <li>
 <p>gigagenie.voice.onSelectedIndex 콜백 구현</p>
