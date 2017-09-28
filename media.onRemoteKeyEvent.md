@@ -27,6 +27,6 @@ extra.key : 키 코드 값
 </ul>
 <pre><code>//callback 방식
 gigagenie.media.onRemoteKeyEvent=function(extra){
-    console.log("Getting onRemoteKeyEvent.”+extra..key);
+    console.log("Getting onRemoteKeyEvent.”+extra.key);
 });
 </code></pre>
