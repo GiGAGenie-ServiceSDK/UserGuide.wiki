@@ -8,7 +8,7 @@
 <p>function showSoftKeyboard(options,callback)</p>
 </li>
 <li>
-<p>options은 다음과 같다.</p>
+options은 다음과 같다.
 <ul>
 <li>options.showFlag : Boolean, Softkeyboard 표시 여부</li>
 </ul>
