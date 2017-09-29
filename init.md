@@ -29,7 +29,7 @@
 <p>result_cd가 200인 경우 다음의 값이 전달된다.</p>
 <ul>
 <li>
-<p>extra.sdkversion : String, Mandatory로 이용가이드 버전이 전달된다.</p>
+<p>extra.sdkversion : String, Mandatory로 앱 버전이 전달된다.</p>
 </li>
 </ul>
 </li>
