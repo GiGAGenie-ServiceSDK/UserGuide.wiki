@@ -67,3 +67,5 @@ gigagenie.voice.getVoiceText(null).then(function(extra){
 //
 })
 </code></pre>
+
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(여기)</a>에서 확인 가능합니다</p>
