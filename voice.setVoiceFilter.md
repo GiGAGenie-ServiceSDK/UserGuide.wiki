@@ -41,3 +41,5 @@ gigagenie.voice.setVoiceFilter(options).then(function(extra){
 
 })
 </code></pre>
+
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-quiz">(GiGA Genie Quiz)</a>에서 확인 가능합니다</p>
