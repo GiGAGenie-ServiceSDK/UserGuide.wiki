@@ -34,4 +34,4 @@ gigagenie.voice.stopTTS(null,function(result_cd,result_msg,extra){
 });
 </code></pre>
 
-<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(여기)</a>에서 확인 가능합니다</p>
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(GiGA Genie 구구단)</a>에서 확인 가능합니다</p>
