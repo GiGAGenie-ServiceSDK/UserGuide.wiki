@@ -44,7 +44,8 @@
 
     ![developermode_page](https://user-images.githubusercontent.com/32326946/30946655-3c9061f4-a440-11e7-9d6c-88a70a909f3e.png)
 
-6. 개발자 모드를 해제하고 싶다면? 개발자 모드 해제 버튼을 눌러주세요.  
+6. 개발자 모드를 해제하고 싶다면? 발화로 "개발자모드 해제" 하거나 개발자모드 해제 버튼을 누르면 됩니다.
+    * 예시) "기가지니, 개발자모드 해제"
 
     ![developermode_release](https://user-images.githubusercontent.com/32326946/30959727-fe2b348e-a47b-11e7-8bb7-d85fe1233a50.png)
 
