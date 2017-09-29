@@ -12,7 +12,7 @@
 [2. 일반사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/2.-%EC%9D%BC%EB%B0%98%EC%82%AC%ED%95%AD
 [3. Namespace별 서비스 제공 목록]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/API-%EC%A0%84%EC%B2%B4-%EB%B3%B4%EA%B8%B0
 [4. API설명]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.-API-%EC%84%A4%EB%AA%85
-[5. 참고사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/5.-%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD
+[5. 참고사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD
 
 **<h2>개발자모드 설정 방법</h2>**
 
