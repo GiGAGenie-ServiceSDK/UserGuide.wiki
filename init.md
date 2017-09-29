@@ -58,3 +58,5 @@ gigagenie.init(options).then(function(extra){
     console.log(&quot;initialize fail&quot;);
 })  
 </code></pre>
+
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(여기)</a>에서 확인 가능합니다</p>
