@@ -4,11 +4,11 @@
 * [일반사항][2. 일반사항]
 * [참고사항][5. 참고사항]
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
-* [4.1 API 초기화][4.1]
+* **API초기화**
   * [gigagenie.init][4.1.1]
   * [gigagenie.init.changeContainerId][4.1.2]
   * [gigagenie.init.onAppStatusChange][4.1.3]
-* [4.2 Voice API][4.2]
+* **Voice API**
   * [voice.getVoiceText][4.2.1]
   * [voice.sendTTS][4.2.2]
   * [voice.onVoiceCommand][4.2.3]
@@ -24,16 +24,16 @@
   * [voice.onReqToneResults][4.2.13]
   * [voice.setVoiceRecogDomain][4.2.14]
   * [voice.onVocDomainTimeout][4.2.15]
-* [4.3 Call API][4.3]
+* **Call API**
   * [call.requestCall][4.3.1]
-* [4.4 데이터 관리][4.4]
+* **데이터 관리**
   * [appdata.createNameSpace][4.4.1]
   * [appdata.destroyNameSpace][4.4.2]
   * [appdata.getKeyData][4.4.3]
   * [appdata.setKeyData][4.4.4]
   * [appdata.delKeyData][4.4.5]
   * [appdata.findKeys][4.4.6]
-* [4.5 G-Box 정보 관리 API][4.5]
+* **G-Box 정보 관리 API**
   * [appinfo.getContainerId][4.5.1]
   * [appinfo.getAuthKey][4.5.2]
   * [appinfo.setAuthKey][4.5.3]
@@ -46,19 +46,19 @@
   * [appinfo.queryAddressBook][4.5.10]
   * [appinfo.getAddressDetail][4.5.11]
   * [appinfo.onChangeUser][4.5.12]
-* [4.6 Media API][4.6]
+* **Media API**
   * [media.onMuteRequest][4.6.1]
   * [media.showSoftKeyboard][4.6.2]
   * [media.onRemoteKeyEvent][4.6.3]
-* [4.7 Payment API][4.7]
+* **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
   * [payment.otvReqPayTokenWithAuth][4.7.3]
-* [4.8 Vision API][4.8]
+* **Vision API**
   * [vision.stopFaceAnalysis][4.8.1]
   * [vision.startFaceAnalysis][4.8.2]
   * [vision.onFaceAnalysisResult][4.8.3]
-* [4.9 Admin API][4.9]
+* **Admin API**
   * [admin.getAuthAppList][4.9.1]
   * [admin.delAuthKey][4.9.2]
   * [admin.delAppData][4.9.3]
