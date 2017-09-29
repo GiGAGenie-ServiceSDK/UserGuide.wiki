@@ -49,3 +49,5 @@ gigagenie.appdata.getKeyData (options).then(function(extra){
 console.log(&quot;Error&quot;);
 })
 </code></pre>
+
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-2048">(GGiGA Genie 2048)</a>에서 확인 가능합니다</p>
