@@ -18,7 +18,7 @@
 
 ※ 개발자 모드는 BaseURLTB 로 연결됩니다. (개발자 모드를 해제하면 BaseURL 로 연결됩니다.)
 
-1. 기가지니 개발자센터에서 AppID를 발급 받으세요.
+1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
 
