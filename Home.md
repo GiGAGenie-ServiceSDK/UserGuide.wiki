@@ -6,6 +6,7 @@
 * [일반사항][2. 일반사항]
 * [참고사항][5. 참고사항]
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
+* [예제(Sample Code Open Sources)](https://github.com/GiGAGenie-ServiceSDK)
 
 [What's New?]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/What's-New%3F
 [1. 개요]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EA%B0%9C%EC%9A%94
