@@ -50,6 +50,7 @@
   * [media.showSoftKeyboard][4.6.2]
   * [media.onRemoteKeyEvent][4.6.3]
   * [media.startRecordAudio][4.6.4]
+  * [media.onVoiceRecordComplete][4.6.5]
 * **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
@@ -116,6 +117,7 @@
 [4.6.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard
 [4.6.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onRemoteKeyEvent
 [4.6.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9D%8C%EC%84%B1-%EB%85%B9%EC%9D%8C-API
+[4.6.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9D%8C%EC%84%B1-%EB%85%B9%EC%9D%8C-%EC%88%98%EC%8B%A0-API
 
 [4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
