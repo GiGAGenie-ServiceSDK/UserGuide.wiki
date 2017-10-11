@@ -49,9 +49,6 @@
   * [media.onMuteRequest][4.6.1]
   * [media.showSoftKeyboard][4.6.2]
   * [media.onRemoteKeyEvent][4.6.3]
-  * [media.startRecordAudio][4.6.4]
-  * [media.onVoiceRecordComplete][4.6.5]
-  * [media.stopRecordAudio][4.6.6]
 * **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
