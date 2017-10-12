@@ -25,7 +25,7 @@
 
     * 예시) "기가지니, 개발자모드"
 
-3. 개발자모드가 실행되면 AppID 입력 창이 보입니다. 리모컨으로 입력하세요. (USB키보드도 사용 가능합니다.)
+3. 개발자모드가 실행되면 AppID 입력 창이 보입니다. 리모컨으로 입력하세요.
 
     ![developermode_main](https://user-images.githubusercontent.com/32326946/30946582-e7a0f550-a43f-11e7-9321-5cdd7d175b17.png)
 
