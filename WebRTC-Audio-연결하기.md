@@ -2,7 +2,7 @@
 
 ### 용어 정리
   * 기가지니 클라이언트 : API를 이용하여 기가지니 단말에서 사용하는 클라이언트
-  * 외부 클라이언트 : 기가지니와 연결하기 위해 외부에서 사용하는 클라이언트
+  * 외부 클라이언트 : 기가지니와 연결하기 위해 외부에서 사용하는 클라이언트 (사용법은 [웹 소켓 이용방법] 을 참고하세요)
 
 ### 전체 이용 플로우 
   * (기가지니) CreateChannel -> (외부) Join session -> (기가지니) StartWebRTCAudio -> (기가지니 또는 외부) StopWebRTCAudio -> (기가지니 또는 외부) destroyChannel 순으로 진행됩니다.
@@ -204,3 +204,4 @@ function sendDestroyMsg(){
 [StartWebRTCAudio]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.startWebRTCAudio
 [stopWebRTCAudio]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
 [destroyChannel]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.destroyChannel
+[웹 소켓 이용방법]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9B%B9-%EC%86%8C%EC%BC%93-%EC%9D%B4%EC%9A%A9%EB%B0%A9%EB%B2%95
