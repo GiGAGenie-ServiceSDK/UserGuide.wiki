@@ -107,8 +107,8 @@ function startWebRTCAudio(){
 }
 ~~~
 
-4. 외부 클라이언트에서 WebRTC Offer를 받고 [Send data]로 Answer를 전송합니다. (아래 외부 클라이언트 소스 참고)
-* 
+4. 외부 클라이언트에서 WebRTC Offer를 받고 [Send data]로 Answer를 전송합니다. 
+* 외부 클라이언트 예시
 ~~~
 //WebRTC 실행
 if (msg.msgtype === 'data') {
