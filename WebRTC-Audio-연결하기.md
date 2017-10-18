@@ -2,10 +2,10 @@
 
 ### 용어 정리
   * 기가지니 클라이언트 : API를 이용하여 기가지니 단말에서 사용하는 클라이언트
-  * 외부 클라이언트 : 기가지니와 연결하기 위해 외부에서 사용하는 클라이언트 (사용법은 [웹 소켓 이용방법] 을 참고하세요)
+  * 웹 클라이언트 : 기가지니 단말과 연결되는 다른 웹 클라이언트 (사용법은 [웹 소켓 이용방법] 을 참고하세요)
 
 ### 전체 이용 플로우 
-  * (기가지니) CreateChannel -> (외부) Join session -> (기가지니) StartWebRTCAudio -> (기가지니 또는 외부) StopWebRTCAudio -> (기가지니 또는 외부) destroyChannel 순으로 진행됩니다.
+  * (기가지니) CreateChannel -> (웹) Join session -> (기가지니) StartWebRTCAudio -> (기가지니 또는 웹) StopWebRTCAudio -> (기가지니 또는 웹) destroyChannel 순으로 진행됩니다.
 
   * ![image](https://user-images.githubusercontent.com/32326946/31703620-6598aa7e-b418-11e7-81b9-4d1b9e91f2a8.png)
 
@@ -46,9 +46,8 @@ function createChannel(){
 };
 ~~~
 
-2. 외부 클라이언트에서 1에서 생성한 Channel로 [Join Session]을 요청합니다. 
-* 외부 클라이언트 예시
-  * 인증 
+2. 웹 클라이언트에서 1에서 생성한 Channel로 [Join Session]을 요청합니다. 
+* 웹 클라이언트 예시
 ~~~
 //최초 서버 접속 시 인증 필요
 if(msg.msgtype === 'notify'){
@@ -95,7 +94,7 @@ else if (msg.msgtype === 'reply') {
 ~~~
 
 3. 기가지니 클라이언트에서 [StartWebRTCAudio]를 이용하여 WebRTC Offer를 전송하고 WebRTC 연결을 시도합니다.  
-※ 외부 클라이언트에서 Offer 전송은 불가합니다.
+※ 웹 클라이언트에서 Offer 전송은 불가합니다.
 * 기가지니 클라이언트 예시
 ~~~
 function startWebRTCAudio(){
@@ -107,8 +106,8 @@ function startWebRTCAudio(){
 }
 ~~~
 
-4. 외부 클라이언트에서 WebRTC Offer를 받고 [Send data]로 Answer를 전송합니다. 
-* 외부 클라이언트 예시
+4. 웹 클라이언트에서 WebRTC Offer를 받고 [Send data]로 Answer를 전송합니다. 
+* 웹 클라이언트 예시
 ~~~
 //WebRTC 실행
 if (msg.msgtype === 'data') {
@@ -167,7 +166,7 @@ function stopWebRTCAudio(){
 ~~~
 
 6. 사용한 Channel을 삭제하려면 기가지니 클라이언트에서 [destroyChannel]를 이용합니다.  
-외부 클라이언트는 [destroy session]을 이용합니다.
+웹 클라이언트는 [destroy session]을 이용합니다.
 * 기가지니 클라이언트 예시
 ~~~
 function destroyChannel(){
