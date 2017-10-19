@@ -4,6 +4,11 @@
   * 기가지니 클라이언트 : API를 이용하여 기가지니 단말에서 사용하는 클라이언트
   * 웹 클라이언트 : 기가지니 단말과 연결되는 다른 웹 클라이언트 (사용법은 [웹 소켓 이용방법] 을 참고하세요)
 
+### 준비 사항
+  * 기가지니 클라이언트에서 [appinfo.getContainerId] 로 Container ID를 미리 받으세요.  
+   Container ID는 웹 클라이언트에서 웹 소켓 인증 시 UUID로 사용됩니다.  
+   자세한 내용은 [웹 소켓 이용방법]의 _인증된 ContainerId 받기_ 를 참고하세요.  
+
 ### 전체 이용 플로우 
   * (기가지니) CreateChannel -> (웹) Join session -> (기가지니) StartWebRTCAudio -> (기가지니 또는 웹) StopWebRTCAudio -> (기가지니 또는 웹) destroyChannel 순으로 진행됩니다.
 
@@ -12,9 +17,6 @@
 ### 세부 이용 플로우
 1. 기가지니 클라이언트에서 Channel을 생성합니다.  
 [CreateChannel] 를 이용하여 데이터를 전송하기 위한 Channel을 생성합니다.  
-※ **[appinfo.getContainerId] 로 Container ID를 미리 받으세요.  
-Container ID는 웹 클라이언트에서 웹 소켓 인증 시 UUID로 사용됩니다.  
-자세한 내용은 [웹 소켓 이용방법]의 인증하기를 참고하세요.**  
 
 ※ WebRTC 연결을 60초 이상 유지하고 싶을 때는 [keepaliveChannel] 을 이용합니다.
 
