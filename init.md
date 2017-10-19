@@ -17,6 +17,7 @@
 <p>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다.</p>
 <ul>
 <li>
+<p>options.keytype="GBOXDEVM" : G-Box 개발 키</p>
 <p>options.keytype="GBOXCOMM" : G-Box 상용 키</p>
 </li>
 </ul>
