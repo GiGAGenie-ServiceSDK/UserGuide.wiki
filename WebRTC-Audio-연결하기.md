@@ -12,6 +12,10 @@
 ### 세부 이용 플로우
 1. 기가지니 클라이언트에서 Channel을 생성합니다.  
 [CreateChannel] 를 이용하여 데이터를 전송하기 위한 Channel을 생성합니다.  
+※ **[appinfo.getContainerId] 로 Container ID를 미리 받으세요.  
+Container ID는 웹 클라이언트에서 웹 소켓 인증 시 UUID로 사용됩니다.  
+자세한 내용은 [웹 소켓 이용방법]의 인증하기를 참고하세요.**  
+
 ※ WebRTC 연결을 60초 이상 유지하고 싶을 때는 [keepaliveChannel] 을 이용합니다.
 
 * 기가지니 클라이언트 예시
@@ -204,3 +208,4 @@ function sendDestroyMsg(){
 [stopWebRTCAudio]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
 [destroyChannel]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.destroyChannel
 [웹 소켓 이용방법]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9B%B9-%EC%86%8C%EC%BC%93-%EC%9D%B4%EC%9A%A9%EB%B0%A9%EB%B2%95
+[appinfo.getContainerId]:https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getContainerId
