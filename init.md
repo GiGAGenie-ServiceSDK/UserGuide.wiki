@@ -49,16 +49,6 @@ gigagenie.init(options,function(result_cd,result_msg,extra){
         console.log(&quot;initialize success&quot;);
     };
 });
-
-//promise 방식
-var options={};
-options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
-options.keytype=&quot;GBOXEMUL&quot;;
-gigagenie.init(options).then(function(extra){
-    console.log(&quot;initialize success&quot;);
-}).catch(function(result_cd,result_msg,extra){
-    console.log(&quot;initialize fail&quot;);
-})  
 </code></pre>
 
 <p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(GiGA Genie 구구단)</a>에서 확인 가능합니다</p>
