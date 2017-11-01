@@ -1,8 +1,12 @@
 <h2>1. API 초기화 (Namespace: gigagenie)</h2>
+※ 현재 대기/동작 모드 전환 API는 제공되지 않습니다.   <br>
+  대신에 화면을 활용하려면 TTS API를 활용하여 TV를 키라는 안내 멘트는 제공 가능합니다.  <br><br>
 
 |순번|서비스명|설명|비고|바로가기|
 |:----:|:--------:|----------|:-----:|:-----:|
 |1|API 초기화| GiGA Genie Service API 를 초기화 한다. | Web &rarr; Native | [gigagenie.init][4.1.1] |
+|2|화자인식된 ContainerId로 변경|화자인식된 ContainerId로 App 실행 환경을 변경한다. | Web &rarr; Native | [gigagenie.init.changeContainerId][4.1.2]|
+|3|Application Pause/Resume Event API|어플리케이션이 Pause 되거나 Resume 될 경우에 이벤트를 알려준다. |Native &rarr; Web | [gigagenie.init.onAppStatusChange][4.1.3] |
 
 <h2>2. Voice API 리스트 정보 (Namespace: gigagenie.voice)</h2>
 <table>
@@ -269,7 +273,7 @@
 </tbody>
 </table>
 
-<h2>5. G-Box 정보 관리 (Namespace: gigagenie.appinfo)</h2>
+<h2>5. G-Box 정보 관리 (Namespace: gigagenie.appinfo)</h2>   
 <table>
 <thead>
 <tr>
@@ -597,6 +601,8 @@
 </table>
 
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
+[4.1.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.changeContainerId
+[4.1.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onAppStatusChange
 
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
 [4.2.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.sendTTS
