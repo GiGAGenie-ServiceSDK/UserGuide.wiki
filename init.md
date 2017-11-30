@@ -43,7 +43,7 @@
 var options={};
 options.apikey=&quot;asdnblkb1231lkj3nrlkjlkjsfsdf&quot;;
 options.keytype=&quot;GBOXDEVM&quot;; // 개발자 모드를 설정하고 사용하세요.  
-//options.keytypd=&quot;GBOXCOMM&quot;; // 개발자센터에서 승인이 되어야 사용하실 수 있습니다.  
+//options.keytype=&quot;GBOXCOMM&quot;; // 개발자센터에서 승인이 되어야 사용하실 수 있습니다.  
 gigagenie.init(options,function(result_cd,result_msg,extra){
     if(result_cd===200){
         console.log(&quot;initialize success&quot;);
