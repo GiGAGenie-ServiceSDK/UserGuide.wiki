@@ -21,6 +21,7 @@ msg(URL)로 모바일 단말의 웹브라우저를 실행시킨다.</p>
 <li>EXEC_CALL : 모바일 통화연결 요청 Push 를 전송한다.</li>
 <li>EXEC_TONE : 화자식별/ 등록 요청한다. </li>
 <li>EXEC_AGREE: 기가지니 홈 화면으로 이동하는 Push를 보낸다. </li>
+<li>EXEC_BANK: 기가지니앱 뱅크 화면으로 이동하는 Push를 보낸다. </li>
 </ul>
 </li>
 <li>options.msg : String, Mandatory로 보내고자 하는 msg이다. EXEC_WEB 의 경우 web url 을, EXEC_CALL 의 경우 통화에 설정할 전화번호를 설정한다.</li>
