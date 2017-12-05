@@ -16,10 +16,8 @@
 <li>
 <p>options.keytype : String, Mandatory 이며 api key 유형으로 다음의 유형을 지원한다.</p>
 <ul>
-<li>
-<p>options.keytype="GBOXDEVM" : G-Box 개발 키 (개발자모드가 설정되어 있어야 합니다.)</p>
-<p>options.keytype="GBOXCOMM" : G-Box 상용 키</p>
-</li>
+<li> options.keytype="GBOXDEVM" : G-Box 개발 키 (개발자모드가 설정되어 있어야 합니다.)</li>
+<li>options.keytype="GBOXCOMM" : G-Box 상용 키</li>
 </ul>
 </ul>
 </li>
@@ -29,9 +27,10 @@
 <li>
 <p>result_cd가 200인 경우 다음의 값이 전달된다.</p>
 <ul>
-<li>
-<p>extra.sdkversion : String, Mandatory로 앱 버전이 전달된다.</p>
-</li>
+<li>extra.sdkversion : String, Mandatory로 이용가이드 버전이 전달된다.</li>
+<li>extra.devicetype : String, Mandatory로 디바이스 유형이 전달된다. 디바이스 유형은 다음과 같다. (sdkversion 1.4에서 지원)
+<ul><li>extra.devicetype === ”GGENIE” : 기가지니</li></ul></li>
+<li>extra.displayflag : String, Mandatory로 해당 디바이스가 화면을 지원하는지 여부를 전달한다. “Y” 의 경우 display 가 지원되며, “N”의 경우 display가 지원되지 않는다. </li>
 </ul>
 </li>
 <li>
