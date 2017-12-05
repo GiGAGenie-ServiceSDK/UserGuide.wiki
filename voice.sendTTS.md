@@ -24,6 +24,13 @@
 <li>[P2] : 200ms의 묵음을 삽입한다.</li>
 <li>[P3] : 300ms의 묵음을 삽입한다.</li>
 </ul>
+<li>options.language : Number, Optional 으로, 재생할 언어를 설정한다. 이 값이 설정되어 있지 않으면 기본으로 한국어를 설정한다.
+<ul>
+<li>options.language=0 : 한국어 설정(default)</li>
+<li>options.language=1 : 영어</li>
+<li>options.language=2 : 중국어</li>
+<li>options.language=3 : 일본어</li>
+</ul></li>
 </ul>
 </li>
 <li>
@@ -47,7 +54,7 @@
 
 <pre><code>//callback 방식
 var options={};
-options.ttstext=&quot;안녕기가지니&quot;
+options.ttstext=”안녕기가지니[P2]일반숫자[P2]1234[P2]끊어읽기[DS]1234[/DS]”;
 gigagenie.voice.sendTTS(options,function(result_cd,result_msg,extra){
     if(result_cd===200){
         //do next action
@@ -55,12 +62,4 @@ gigagenie.voice.sendTTS(options,function(result_cd,result_msg,extra){
         //extra.reason 에 voice 오류 전달.
     };
 });
-//promise 방식
-var options={};
-options.ttstext=&quot;안녕기가지니&quot;
-gigagenie.voice.sendTTS(options).then(function(extra){
-    //do next action
-}).catch(function(result_cd,result_msg,extra){
-    //extra.reason 에 voice 오류 전달.
-})
 </code></pre>
