@@ -1,28 +1,28 @@
-# Channel 이벤트 수신 
+# Channel 이벤트 수신
 
 <h2>gigagenie.media.onChannelEvent</h2>
 
-<p>
+[media.createChannel][4.6.7] 에서 생성한 Channel의 이벤트를 수신한다.
 
-`createChannel` 에서 생성한 Channel의 이벤트를 수신한다.</p>
 <ul>
 <li>
 <p>gigagenie.media.onChannelEvent 콜백 구현</p>
 </li>
 <li>
 <p>콜백은 function callback(extra) 로 구현해야 한다.</p>
-<ul>
-<li> extra는 웹 소켓 응답이 전달된다. (웹 소켓 이용방법 참고)</li>
-</ul>
+<ul><li>
 
-<li>
-<p>사용 예</p>
+extra는 웹 소켓 응답이 전달된다. ([Appendix][Appendix] 참고)</li><ul>
 </li>
-</ul>
-
-~~~
+<li>
+사용 예
+<pre><code>
 //callback 방식
 gigagenie.media.onChannelEvent=function(result_cd,result_msg,extra){
         console.log('onChannelEvent extra:'+JSON.stringify(extra));
+        alert('onChannelEvent extra:'+JSON.stringify(extra));
 };
-~~~
+</code><pre>
+
+[4.6.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.createChannel 
+[Appendix]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix
