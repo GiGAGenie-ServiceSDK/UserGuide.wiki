@@ -12,7 +12,6 @@
 <ul>
 <li>options.homeShoppingCode : String, Mandatory제휴사 코드</li>
 <li>options.payOption: Number, Mandatory 인증방법(1: 리모콘, 2: 음성)</li>
-<li>options.packageName: String, Mandatory제휴사 패키지 이름</li>
 </ul>
 </li>
 <li>
@@ -37,8 +36,7 @@
 var options={};
 options.homeShoppingCode=’1111111111’;
 options.payOption=2;
-options.packageName=’aksdnalsd’;
-gigagenie.payment.reqPayToken(options,function(result_cd,result_msg,extra){
+gigagenie.payment.otvReqPayToken(options,function(result_cd,result_msg,extra){
     if(result_cd===200){
         if(extra.reqResult==’Success’){
             console.log(‘PayToken:’+extra.purchaseAuthToken);
