@@ -2,7 +2,9 @@
 
 <h2>gigagenie.vision.startFaceAnalysis</h2>
 
-<p>Camera 가 부착된 GiGA Genie에서 영상인식 서비스를 시작한다. 영상인식 서비스가 시작되면 4.8.3의 onFaceAnalysisResult에 영상인식정보 Event가 올라온다.</p>
+<p>
+
+Camera 가 부착된 GiGA Genie에서 영상인식 서비스를 시작한다. 영상인식 서비스가 시작되면 [vision.onFaceAnalysisResult][4.8.3] 에 영상인식정보 Event가 올라온다.</p>
 <ul>
 <li>
 <p>function startFaceAnalysis(options,callback)</p>
@@ -33,3 +35,5 @@ gigagenie.vision.startFaceAnalysis(null,function(result_cd,result_msg,extra){
     }
 });
 </code></pre>
+
+[4.8.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
