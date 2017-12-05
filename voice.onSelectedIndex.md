@@ -2,7 +2,7 @@
 
 <h2> gigagenie.voice.onSelectedIndex</h2>
 
-<p>4.2.4 의 음성 선택번호 수신 설정 API 호출에 따라 사용자가 KWS 이후 발화한 번호 정보를 전달한다. 번호는 1-6번까지만 인식 가능하다.</p>
+[voice.setKwsVoiceRecv][4.2.4] 의 음성 선택번호 수신 설정 API 호출에 따라 사용자가 KWS 이후 발화한 번호 정보를 전달한다. 번호는 1-6번까지만 인식 가능하다.</p>
 <ul>
 <li>
 <p>gigagenie.voice.onSelectedIndex 콜백 구현</p>
@@ -32,3 +32,5 @@
             break;
 });
 </code></pre>
+
+[4.2.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setKwsVoiceRecv
