@@ -49,6 +49,15 @@
   * [media.onMuteRequest][4.6.1]
   * [media.showSoftKeyboard][4.6.2]
   * [media.onRemoteKeyEvent][4.6.3]
+  * [media.startRecordAudio][4.6.4]
+  * [media.onVoiceRecordComplete][4.6.5]
+  * [media.stopRecordAudio][4.6.6]
+  * [media.createChannel][4.6.7]
+  * [media.destroyChannel][4.6.8]
+  * [media.startWebRTCAudio][4.6.9]
+  * [media.stopWebRTCAudio][4.6.10]
+  * [media.keepaliveChannel][4.6.11]
+  * [media.onChannelEvent][4.6.12]
 * **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
@@ -114,9 +123,15 @@
 [4.6.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onMuteRequest
 [4.6.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard
 [4.6.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onRemoteKeyEvent
-[4.6.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9D%8C%EC%84%B1-%EB%85%B9%EC%9D%8C-API
-[4.6.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9D%8C%EC%84%B1-%EB%85%B9%EC%9D%8C-%EC%88%98%EC%8B%A0-API
-[4.6.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%9D%8C%EC%84%B1-%EB%85%B9%EC%9D%8C-%EC%A4%91%EC%A7%80-API
+[4.6.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.startRecordAudio
+[4.6.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onVoiceRecordComplete
+[4.6.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopRecordAudio
+[4.6.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.createChannel
+[4.6.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.destroyChannel
+[4.6.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.startWebRTCAudio
+[4.6.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
+[4.6.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.keepaliveChannel
+[4.6.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onChannelEvent
 
 [4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
