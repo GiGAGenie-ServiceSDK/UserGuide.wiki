@@ -22,6 +22,21 @@ TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음
 </ul>
 </ul>
 <li>options.voicemsg : String, Optional으로 voicemsg 내용을 TTS로 재생한 후 음성 인식을 시작한다.</li>
+<li>options.ttslanguage : Number, Optional으로 voicemsg를 TTS로 재생할 언어를 설정한다. 이 값이 설정되어 있지 않으면 기본으로 한국어를 설정한다.
+<ul><li>options.ttslanguage=0 : 한국어 설정(default)</li>
+<li>options.ttslanguage=1 : 영어</li>
+<li>options.ttslanguage=2 : 중국어</li>
+<li>options.ttslanguage=3 : 일본어</li>
+</ul></li>
+<li>options.voicelanguage : Number, Optional으로 음성인식에서 사용할 언어를 설정한다. 이 값이 설정되어 있지 않으면 기본으로 한국어를 설정한다.
+<ul>
+<li>options.voicelanguage=0 : 한국어 설정(default)</li>
+<li>options.voicelanguage=1 : 영어</li>
+<li>options.voicelanguage=2 : 중국어</li>
+<li>options.voicelanguage=3 : 일본어</li>
+</ul></li>
+<li>options.timeout: Number, Optional로 음성인식 대기 시간(초)을 설정한다. 10초 이하로만 설정 가능하며, 이 값이 없으면 10초가 기본 대기 시간이다.</li>
+<li>options.text: String, Optional 로 음성인식의 정확도를 계산하기 위하여 인식되어야 하는 Text 이다. 정확도는 voicelanguage가 1(영어)인 경우에 대해서만 지원된다.</li>
 </ul>
 </ul>
 <ul>
@@ -34,11 +49,13 @@ TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음
 <li>502: 재생 실패</li>
 <li>503: stopTTS에 의한 TTS 종료</li>
 <li>504: mute 상태로 TTS 재생 불가</li>
+<li>505: 처리 용량 초과(다국어 음성인식 중 서버 용량 초과시 발생)</li>
 </ul>
 <li>
 <p>extra 값에 다음이 설정되어 전달된다.</p>
 <ul>
 <li>extra.voicetext : String, Mandatory 로 음성인식된 Text 가 전달된다.</li>
+<li>extra.accuracy : Number, Optional로 인식된 결과의 정확도이다. (options.text가 설정되어 있고 options.voicelanguage가 1인 경우에만 설정되어 리턴됨) </li>
 </ul>
 </li>
 <li>
@@ -60,12 +77,6 @@ gigagenie.voice.getVoiceText(options,function(result_cd,result_msg,extra){
         console.log(&quot;Received Text is &quot;+extra.voicetext);
     };
 });
-//promise 방식
-gigagenie.voice.getVoiceText(null).then(function(extra){
-    console.log(&quot;Received Text is &quot;+extra.voicetext);
-}).catch(function(result_cd,result_msg,extra){
-//
-})
 </code></pre>
 
 <p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(GiGA Genie 구구단)</a>에서 확인 가능합니다</p>
