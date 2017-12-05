@@ -16,16 +16,15 @@
 <li>userGenderList : 인식된 사용자의 성별추정 값 JSON Array (String Array 임, 값은 M이면 남, F이면 여)</li>
 <li>userExpressionList: 인식된 사용자의 표정 추정 값으로JSON Array (String Array 임, 값은 Neutral, Smile, null 임)</li>
 <li>userCount : 감지된 사용자 수, Number</li>
-</ul>
-</li>
-<li>
-<p>extra값은 null이다.</p>
+<li>envAccuracy : 정확도, Number
 <ul>
 <li>1: QVGA 가로(320x240)</li>
 <li>2: VGA 세로(480x640)</li>
 <li>3: VGA 가로(640x480)</li>
 <li>4: HD (1280x720)</li>
 <li>5: FHD (1920x1080)</li>
+</ul>
+</li>
 </ul>
 </li>
 <li>
