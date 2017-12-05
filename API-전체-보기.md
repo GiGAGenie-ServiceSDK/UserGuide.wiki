@@ -456,6 +456,96 @@
 [media.onRemoteKeyEvent][4.6.3]
 </td>
 </tr>
+<tr>
+<td>4</td>
+<td>음성 녹음 API</td>
+<td>음성 녹음 및 녹음 데이터를 전달한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.startRecordAudio][4.6.4]
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>음성 녹음 수신</td>
+<td>음성 녹음 API 에 의한 녹음 결과를 받는 Event Callback이다.</td>
+<td>Native &rarr; Web</td>
+<td>
+
+[media.onVoiceRecordComplete][4.6.5]
+</td>
+</tr>
+<tr>
+<td>6</td>
+<td>음성 녹음 중지</td>
+<td>음성 녹음을 중지한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.stopRecordAudio][4.6.6]
+</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Channel 생성</td>
+<td>기가지니와 P2P로 데이터를 전송하기 위한 Channel을 생성한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.createChannel][4.6.7]
+</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Channel 제거</td>
+<td>생성한 Channel을 제거한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.destroyChannel][4.6.8]
+</td>
+</tr>
+<tr>
+<td>9</td>
+<td>WebRTC Audio 연결</td>
+<td>생성한 channel에WebRTC 프로토콜 기반 Audio Stream 을 연결한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.startWebRTCAudio][4.6.9]
+</td>
+</tr>
+<tr>
+<td>10</td>
+<td>WebRTC Audio 연결 해제</td>
+<td>생성한 webrtcaudio 연결을 해제한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.stopWebRTCAudio][4.6.10]
+</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Channel 연결 유지</td>
+<td>생성한 Channel 연결을 유지한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[media.keepaliveChannel][4.6.11]
+</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Channel 이벤트 수신</td>
+<td>생성한 Channel의 이벤트를 수신한다.</td>
+<td>Native &rarr; Web</td>
+<td>
+
+[media.onChannelEvent][4.6.12]
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -646,6 +736,15 @@
 [4.6.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onMuteRequest
 [4.6.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard
 [4.6.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onRemoteKeyEvent
+[4.6.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.startRecordAudio
+[4.6.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onVoiceRecordComplete
+[4.6.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopRecordAudio
+[4.6.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.createChannel
+[4.6.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.destroyChannel
+[4.6.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.startWebRTCAudio
+[4.6.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
+[4.6.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.keepaliveChannel
+[4.6.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onChannelEvent
 
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
 [4.7.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayToken
