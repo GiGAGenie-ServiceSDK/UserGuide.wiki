@@ -23,6 +23,10 @@
 <li>500: 시스템 Error</li>
 </ul>
 </li>
+<li>extra 값에 다음이 설정되어 전달된다.
+<ul>
+<li>extra.data : String, Mandatory 로 key에 대한 text 데이터가 전달된다.</li>
+</ul></li>
 <li>
 <p>사용 예</p>
 </li>
