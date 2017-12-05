@@ -2,7 +2,7 @@
 
 <h2>gigagenie.media.onRemoteKeyEvent</h2>
 
-<p>JS Keycode가 없는 리모컨 키 이벤트를 수신한다. (JS Keycode는 5.2 참고)</p>
+JS Keycode가 없는 리모컨 키 이벤트를 수신한다. (JS Keycode는 [리모컨 Key Code 가이드][리모컨 Key Code 가이드] 참고)
 <ul>
 <li>
 <p>gigagenie.media.onRemoteKeyEvent</p>
@@ -30,3 +30,5 @@ gigagenie.media.onRemoteKeyEvent=function(extra){
     console.log("Getting onRemoteKeyEvent.”+extra.key);
 });
 </code></pre>
+
+[리모컨 Key Code 가이드]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD#%EB%A6%AC%EB%AA%A8%EC%BB%A8-key-code-%EA%B0%80%EC%9D%B4%EB%93%9C
