@@ -54,8 +54,8 @@
   * [payment.otvReqPayToken][4.7.2]
   * [payment.otvReqPayTokenWithAuth][4.7.3]
 * **Vision API**
-  * [vision.stopFaceAnalysis][4.8.1]
-  * [vision.startFaceAnalysis][4.8.2]
+  * [vision.startFaceAnalysis][4.8.1]
+  * [vision.stopFaceAnalysis][4.8.2]
   * [vision.onFaceAnalysisResult][4.8.3]
 * **Admin API**
   * [admin.getAuthAppList][4.9.1]
@@ -124,8 +124,8 @@
 [4.7.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayTokenWithAuth
 
 [4.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.8-Vision-API
-[4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
-[4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
 [4.8.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
 
 [4.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.9-Admin-API
