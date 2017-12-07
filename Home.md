@@ -5,6 +5,7 @@
 * [개요][1. 개요]
 * [일반사항][2. 일반사항]
 * [참고사항][5. 참고사항]
+* [Appendix][6. 별첨]
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
 * [예제(Sample Code Open Sources)](https://github.com/GiGAGenie-ServiceSDK)
 
@@ -14,6 +15,7 @@
 [3. Namespace별 서비스 제공 목록]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/API-%EC%A0%84%EC%B2%B4-%EB%B3%B4%EA%B8%B0
 [4. API설명]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.-API-%EC%84%A4%EB%AA%85
 [5. 참고사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD
+[6. 별첨]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix
 
 **<h2>개발자모드 설정 방법</h2>**
 
