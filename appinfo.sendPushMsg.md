@@ -5,6 +5,12 @@
 <p>해당 GiGA Genie 에 등록된 GiGA Genie Companion App 에 Push 메시지를 보낸다.
 Push 메시지는 모바일 단말에 푸시 팝업이 보여지며 해당 팝업 클릭시 해당
 msg(URL)로 모바일 단말의 웹브라우저를 실행시킨다.</p>
+
+**※ 주의 ※**  
+기가지니 단말과 기가지니 앱이 **페어링 되어 있어야 가능합니다.**  
+페어링이 되어 있지 않을 경우 페어링 요청하는 팝업을 띄워 주세요.  
+페어링 유무는 [appinfo.getUserInfo](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getUserInfo)의 `extra.registwithapp`으로 확인하실 수 있습니다. 
+
 <ul>
 <li>
 <p>function sendPushMsg(options,callback)</p>
