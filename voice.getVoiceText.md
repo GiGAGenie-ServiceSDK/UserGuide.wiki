@@ -32,8 +32,6 @@ TTS와 음성인식 모두 종료된다. 음성인식이 진행되면 해당 음
 <ul>
 <li>options.voicelanguage=0 : 한국어 설정(default)</li>
 <li>options.voicelanguage=1 : 영어</li>
-<li>options.voicelanguage=2 : 중국어</li>
-<li>options.voicelanguage=3 : 일본어</li>
 </ul></li>
 <li>options.timeout: Number, Optional로 음성인식 대기 시간(초)을 설정한다. 10초 이하로만 설정 가능하며, 이 값이 없으면 10초가 기본 대기 시간이다.</li>
 <li>options.text: String, Optional 로 음성인식의 정확도를 계산하기 위하여 인식되어야 하는 Text 이다. 정확도는 voicelanguage가 1(영어)인 경우에 대해서만 지원된다.</li>
