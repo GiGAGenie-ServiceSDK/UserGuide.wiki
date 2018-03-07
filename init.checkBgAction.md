@@ -23,7 +23,7 @@
 <ul><li>extra.actionCode : Background에서 실행중인 actionCode</li></ul>
 </li>
 <li>사용 예</li>
-<code><pre>//callback 방식
+<pre><code>//callback 방식
 var options={};
 gigagenie.init.checkBgAction(options,function(result_cd,result_msg,extra){
   if(result_cd===200){
