@@ -23,7 +23,7 @@
 </ul>
 </li>
 <li>사용 예</li>
-<code><pre>//callback 방식
+<pre><code>//callback 방식
 var options={};
 options.operation=”Greeting”;
 options.parameters={myname:’Kim”};
