@@ -11,7 +11,7 @@
 <p>콜백은 function callback(operation,parameters) 로 구현해야 하며 각각 호출할 때 설정한 값들이 넘겨진다.</p>
 </li>
 <li>사용 예</li>
-<code><pre>
+<pre><code>
 gigagenie.init.onFgCall=function(operation,parameters){
 switch(operation){
   case ‘Greeting’:
