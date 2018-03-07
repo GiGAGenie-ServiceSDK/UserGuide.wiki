@@ -23,7 +23,7 @@
 </ul>
 </li>
 <li>사용 예</li>
-<code><pre>
+<pre><code>
 var options={};
 options.appid="A0000006"; //수정하고 사용하세요.
 options.actioncode="test"; //수정하고 사용하세요.
