@@ -18,7 +18,7 @@
 </ul>
 </li>
 <li>사용 예</li>
-<code><pre>//callback 방식
+<pre><code>//callback 방식
 var options={};
 gigagenie.init.stopBgAction(options,function(result_cd,result_msg,extra){
   if(result_cd===200){
