@@ -25,7 +25,7 @@
 <li>
 <p>사용 예 </p>
 </li>
-<code><pre>
+<pre><code>
 //callback 방식
 var options={};
 options.actionCode=”startBackground”;
