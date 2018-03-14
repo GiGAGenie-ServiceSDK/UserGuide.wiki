@@ -10,7 +10,7 @@
 <li>
 콜백은 function callback(extra) 로 구현해야 하며 extra는 다음의 값이 전달된다.<ul>
 <li>
-<p>extra.regResult: String, Mandatory 로 등록 이벤트 이다. 다음의 값을 가진다</p>
+<p>extra.regResult: String, Mandatory 로 등록 이벤트이며 다음의 값을 가진다.</p>
 <ul>
 <li>extra.regEvent=”01”: (화자식별) 목소리 등록 모드</li>
 <li>extra.regEvent=”03”: (화자식별) 목소리 종료 모드</li>
