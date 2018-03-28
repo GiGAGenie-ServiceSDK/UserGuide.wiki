@@ -43,4 +43,4 @@ console.log(“Streaming recognize mod has been unset”);
 }
 </code></pre>
 
-[4.2.16]: 
+[4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
