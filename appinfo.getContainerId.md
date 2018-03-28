@@ -21,6 +21,7 @@
 <p>extra 값에 다음이 설정되어 전달된다.</p>
 <ul>
 <li>extra.containerid: String, Mandatory 로 Container 의 ID 값이다.</li>
+<li>extra.deviceid: String, Mandatory 로 단말에 Unique 한 ID 값이다.</li>
 </ul>
 </li>
 <li>
@@ -37,11 +38,4 @@ gigagenie.appinfo.getContainerId(options,function(result_cd,result_msg,extra){
         console.log(&quot;getContainerId is fail.&quot;);
     }
 });
-//promise 방식
-var options={};
-gigagenie.appinfo.getContainerId(options).then(function(extra){
-    console.log(&quot;The container id is &quot; + extra.containerid);
-}).catch(function(result_cd,result_msg,extra){
-    console.log(&quot;getContainerId is fail.&quot;);
-})
 </code></pre>
