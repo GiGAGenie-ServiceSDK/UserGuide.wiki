@@ -9,6 +9,18 @@
   * [gigagenie.init][4.1.1]
   * [gigagenie.init.changeContainerId][4.1.2]
   * [gigagenie.init.onAppStatusChange][4.1.3]
+  * [gigagenie.init.getDeviceRegInfo][4.1.4]
+  * [gigagenie.init.startBgAction][4.1.5]
+  * [gigagenie.init.stopBgAction][4.1.6]
+  * [gigagenie.init.checkBgAction][4.1.7]
+  * [gigagenie.init.startFgAction][4.1.8]
+  * [gigagenie.init.stopFgAction][4.1.9]
+  * [gigagenie.init.checkFgAction][4.1.10]
+  * [gigagenie.init.fgCall][4.1.11]
+  * [gigagenie.init.onFgCall][4.1.12]
+  * [gigagenie.init.bgCall][4.1.13]
+  * [gigagenie.init.onBgCall][4.1.14]
+  * [gigagenie.init.runApp][4.1.15]
 * **Voice API**
   * [voice.getVoiceText][4.2.1]
   * [voice.sendTTS][4.2.2]
@@ -25,6 +37,10 @@
   * [voice.onReqToneResults][4.2.13]
   * [voice.setVoiceRecogDomain][4.2.14]
   * [voice.onVocDomainTimeout][4.2.15]
+  * [voice.setStreamingRecognize][4.2.16]
+  * [voice.onStreamingRecogResult][4.2.17]
+  * [voice.checkStreamingRecognize][4.2.18]
+  * [voice.setKwsStatus][4.2.19]
 * **Call API**
   * [call.requestCall][4.3.1]
 * **데이터 관리**
@@ -60,10 +76,15 @@
   * [media.stopWebRTCAudio][4.6.10]
   * [media.keepaliveChannel][4.6.11]
   * [media.onChannelEvent][4.6.12]
+  * [media.getOTVChannel][4.6.13]
+  * [media.setOTVChannel][4.6.14]
+  * [media.sendMsgToOTVWebApp][4.6.15]
+  * [media.onOTVWebAppMsg][4.6.16]
 * **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
   * [payment.otvReqPayTokenWithAuth][4.7.3]
+  * [payment.getOtvSaid][4.7.4]
 * **Vision API**
   * [vision.startFaceAnalysis][4.8.1]
   * [vision.stopFaceAnalysis][4.8.2]
@@ -78,6 +99,18 @@
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
 [4.1.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.changeContainerId
 [4.1.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onAppStatusChange
+[4.1.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.getDeviceRegInfo
+[4.1.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.startBgAction
+[4.1.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.stopBgAction
+[4.1.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.checkBgAction
+[4.1.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.startFgAction
+[4.1.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.stopFgAction
+[4.1.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.checkFgAction
+[4.1.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.fgCall
+[4.1.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onFgCall
+[4.1.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.bgCall
+[4.1.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onBgCall
+[4.1.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.runApp
 
 [4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.2-Voice-API
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
@@ -95,6 +128,10 @@
 [4.2.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onReqToneResults
 [4.2.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceRecogDomain
 [4.2.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVocDomainTimeout
+[4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
+[4.2.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onStreamingRecogResult
+[4.2.18]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.checkStreamingRecognize
+[4.2.19]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setKwsStatus
 
 [4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
 [4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
@@ -120,6 +157,9 @@
 [4.5.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.queryAddressBook
 [4.5.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAddressDetail
 [4.5.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.onChangeUser
+[4.5.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.showRegistUI
+[4.5.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.clearRegistUI
+
 
 [4.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.6-Media-API
 [4.6.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onMuteRequest
@@ -134,11 +174,16 @@
 [4.6.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
 [4.6.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.keepaliveChannel
 [4.6.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onChannelEvent
+[4.6.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.getOTVChannel
+[4.6.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.setOTVChannel
+[4.6.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.sendMsgToOTVWebApp
+[4.6.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onOTVWebAppMsg
 
 [4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
 [4.7.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayToken
 [4.7.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayTokenWithAuth
+[4.7.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.getOtvSaid
 
 [4.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.8-Vision-API
 [4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
