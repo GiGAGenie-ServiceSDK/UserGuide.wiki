@@ -63,6 +63,8 @@
   * [appinfo.queryAddressBook][4.5.10]
   * [appinfo.getAddressDetail][4.5.11]
   * [appinfo.onChangeUser][4.5.12]
+  * [appinfo.showRegistUI][4.5.13]
+  * [appinfo.clearRegistUI][4.5.14]
 * **Media API**
   * [media.onMuteRequest][4.6.1]
   * [media.showSoftKeyboard][4.6.2]
