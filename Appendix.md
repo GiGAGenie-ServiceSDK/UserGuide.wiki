@@ -299,3 +299,16 @@ Session 종료을 요청합니다.  <br>
 
 ![6.8.1](https://user-images.githubusercontent.com/32326946/33589569-98204410-d9bc-11e7-8a34-aa346702bb94.png)
 
+<h2>OTV WebApp Message 정의</h2>
+
+| 기능           | Message               | 발화패턴 예시                              |
+|----------------|-----------------------|--------------------------------------------|
+| 초기화면       | webapp.home           | 처음으로, 초기화면                         |
+| 상담전화연결   | webapp.call           | 주문전화, 상담전화                         |
+| 바로주문       | webapp.order.now      | 바로주문, 주문해줘                         |
+| 상품검색       | webapp.product.search | <상품명> 상품 찾아줘, <상품명> 상품 보여줘 |
+| 상품추천       | webapp.rec            | 추천상품, 상품추천해줘                     |
+| 다음동영상노출 | webapp.vod.next       | 다음방송상품, 다음시간상품                 |
+| TV편성표보기   | webapp.vod.schedule   | <채널명> 편성표                            |
+| 도움말         | webapp.help           | <채널명> 도움말, <채널명> 안내             |
+
