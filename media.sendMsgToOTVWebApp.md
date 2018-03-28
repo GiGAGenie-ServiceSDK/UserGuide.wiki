@@ -40,4 +40,4 @@ gigagenie.media.setMsgToOTVWebApp(options,function(result_cd,result_msg,extra){
 </code><pre>
 
 [4.6.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onOTVWebAppMsg
-[Appendix]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix#-otv-webapp-message-%EC%A0%95%EC%9D%98
+[Appendix]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix#otv-webapp-message-%EC%A0%95%EC%9D%98
