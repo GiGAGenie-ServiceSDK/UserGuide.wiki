@@ -27,4 +27,4 @@ gigagenie.media.onOTVWebAppMsg=function(extra){
 };
 </code><pre>
 
-[Appendix]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix#-otv-webapp-message-%EC%A0%95%EC%9D%98
+[Appendix]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix#otv-webapp-message-%EC%A0%95%EC%9D%98
