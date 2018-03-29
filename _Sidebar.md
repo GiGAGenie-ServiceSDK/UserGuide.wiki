@@ -91,11 +91,13 @@
   * [vision.startFaceAnalysis][4.8.1]
   * [vision.stopFaceAnalysis][4.8.2]
   * [vision.onFaceAnalysisResult][4.8.3]
+* **통계 API**
+  * [stat.trackEvent][4.9.1]
 * **Admin API**
-  * [admin.getAuthAppList][4.9.1]
-  * [admin.delAuthKey][4.9.2]
-  * [admin.delAppData][4.9.3]
-  * [admin.getAppSetFlag][4.9.4]
+  * [admin.getAuthAppList][4.10.1]
+  * [admin.delAuthKey][4.10.2]
+  * [admin.delAppData][4.10.3]
+  * [admin.getAppSetFlag][4.10.4]
 
 [4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.1-API-%EC%B4%88%EA%B8%B0%ED%99%94
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
@@ -192,11 +194,14 @@
 [4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
 [4.8.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
 
-[4.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.9-Admin-API
-[4.9.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAuthAppList
-[4.9.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAuthKey
-[4.9.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAppData
-[4.9.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAppSetFlag
+[4.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.9-%ED%86%B5%EA%B3%84-API
+[4.9.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/stat.trackEvent
+
+[4.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.10-Admin-API
+[4.10.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAuthAppList
+[4.10.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAuthKey
+[4.10.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAppData
+[4.10.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAppSetFlag
 
 [What's New?]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/What's-New%3F
 [1. 개요]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EA%B0%9C%EC%9A%94
