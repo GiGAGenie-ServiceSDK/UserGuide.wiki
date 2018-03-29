@@ -5,6 +5,18 @@
 |1|API 초기화| GiGA Genie Service API 를 초기화 한다. | Web &rarr; Native | [gigagenie.init][4.1.1] |
 |2|화자인식된 ContainerId로 변경|화자인식된 ContainerId로 App 실행 환경을 변경한다. | Web &rarr; Native | [gigagenie.init.changeContainerId][4.1.2]|
 |3|Application Pause/Resume Event API|어플리케이션이 Pause 되거나 Resume 될 경우에 이벤트를 알려준다. |Native &rarr; Web | [gigagenie.init.onAppStatusChange][4.1.3] |
+|4|단말 등록 정보 조회 |단말 등록 정보를 조회한다.|Web &rarr; Native | [gigagenie.init.getDeviceRegInfo][4.1.4] |
+|5|Background Action<br>실행|Full/Overlay ActionCode에서 실행중인 웹에서 Background Action 을 실행한다.|Web &rarr; Native | [gigagenie.init.startBgAction][4.1.5] |
+|6|Background Action<br>중지 |Full/Overlay ActionCode에서 실행중인 웹에서 실행중인 Background Action 을 중지한다.|Web &rarr; Native | [gigagenie.init.stopBgAction][4.1.6] |
+|7|Background Action<br>확인 |Full/Overlay ActionCode에서 현재 실행중인 background action 을 조회한다.|Web &rarr; Native | [gigagenie.init.checkBgAction][4.1.7] |
+|8|Foreground Action<br>실행 |Background 에서 실행중인 웹에서 Foreground action을 실행한다.|Web &rarr; Native | [gigagenie.init.startFgAction][4.1.8] |
+|9|Foreground Action<br>중지 |Background 에서 실행중인 웹에서 Foreground action을 중지한다.|Web &rarr; Native | [gigagenie.init.stopFgAction][4.1.9] |
+|10|Foreground Action<br>확인 |Background 에서 실행중인 웹에서 Foreground action을 조회한다.|Web &rarr; Native | [gigagenie.init.checkFgAction][4.1.10] |
+|11|Foreground 함수 호출 |Background Action 에서 Foreground 에 등록된 gigagenie.init.onFgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.fgCall][4.1.11] |
+|12|Foreground 호출 함수 등록 |11번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onFgCall][4.1.12] |
+|13|Background 함수 호출|Foreground Action 에서 Background 에 등록된 gigagenie.init.onBgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.bgCall][4.1.13] |
+|14|Background 호출 함수 등록 |13번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onBgCall][4.1.14] |
+|15|다른 app 호출|다른 app 을 호출한다.|Web &rarr; Native | [gigagenie.init.runApp][4.1.15] |
 
 <h2>2. Voice API 리스트 정보 (Namespace: gigagenie.voice)</h2>
 <table>
@@ -637,7 +649,7 @@
 </tbody>
 </table>
 
-<h2>9. Admin API (Namespace: gigagenie.admin)</h2>
+<h2>9. 통계 API (Namespace: gigagenie.stat)</h2>
 <table>
 <thead>
 <tr>
@@ -645,6 +657,32 @@
 <th>서비스명</th>
 <th>설명</th>
 <th>비고</th>
+<th>바로가기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Event Tracking API</td>
+<td>Tracking 하고자 하는 Event를 설정한다. </td>
+<td>Web &rarr; Native</td>
+<td>
+
+[stat.trackEvent][4.9.1]
+</td>
+</tr>
+</tbody>
+</table>
+
+<h2>10. Admin API (Namespace: gigagenie.admin)</h2>
+<table>
+<thead>
+<tr>
+<th>순번</th>
+<th>서비스명</th>
+<th>설명</th>
+<th>비고</th>
+<th>바로가기</th>
 </tr>
 </thead>
 <tbody>
@@ -655,7 +693,7 @@
 <td>Web &rarr; Native</td>
 <td>
 
-[admin.getAuthAppList][4.9.1]
+[admin.getAuthAppList][4.10.1]
 </td>
 </tr>
 <tr>
@@ -665,7 +703,7 @@
 <td>Web &rarr; Native</td>
 <td>
 
-[admin.delAuthKey][4.9.2]
+[admin.delAuthKey][4.10.2]
 </td>
 </tr>
 <tr>
@@ -675,7 +713,7 @@
 <td>Web &rarr; Native</td>
 <td>
 
-[admin.delAppData][4.9.3]
+[admin.delAppData][4.10.3]
 </td>
 </tr>
 <tr>
@@ -685,7 +723,7 @@
 <td>Web &rarr; Native</td>
 <td>
 
-[admin.getAppSetFlag][4.9.4]
+[admin.getAppSetFlag][4.10.4]
 </td>
 </tr>
 </tbody>
@@ -694,7 +732,20 @@
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
 [4.1.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.changeContainerId
 [4.1.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onAppStatusChange
+[4.1.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.getDeviceRegInfo
+[4.1.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.startBgAction
+[4.1.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.stopBgAction
+[4.1.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.checkBgAction
+[4.1.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.startFgAction
+[4.1.9]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.stopFgAction
+[4.1.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.checkFgAction
+[4.1.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.fgCall
+[4.1.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onFgCall
+[4.1.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.bgCall
+[4.1.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onBgCall
+[4.1.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.runApp
 
+[4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.2-Voice-API
 [4.2.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.getVoiceText
 [4.2.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.sendTTS
 [4.2.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceCommand
@@ -710,9 +761,15 @@
 [4.2.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onReqToneResults
 [4.2.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceRecogDomain
 [4.2.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVocDomainTimeout
+[4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
+[4.2.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onStreamingRecogResult
+[4.2.18]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.checkStreamingRecognize
+[4.2.19]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setKwsStatus
 
+[4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.3-Call-API
 [4.3.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/call.requestCall
 
+[4.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B4%80%EB%A6%AC-API
 [4.4.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.createNameSpace
 [4.4.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.destroyNameSpace
 [4.4.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.getKeyData
@@ -720,6 +777,7 @@
 [4.4.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.delKeyData
 [4.4.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appdata.findKeys
 
+[4.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.5-G-Box-%EC%A0%95%EB%B3%B4-%EA%B4%80%EB%A6%AC-API
 [4.5.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getContainerId
 [4.5.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAuthKey
 [4.5.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.setAuthKey
@@ -732,7 +790,11 @@
 [4.5.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.queryAddressBook
 [4.5.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getAddressDetail
 [4.5.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.onChangeUser
+[4.5.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.showRegistUI
+[4.5.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.clearRegistUI
 
+
+[4.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.6-Media-API
 [4.6.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onMuteRequest
 [4.6.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard
 [4.6.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onRemoteKeyEvent
@@ -745,16 +807,26 @@
 [4.6.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.stopWebRTCAudio
 [4.6.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.keepaliveChannel
 [4.6.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onChannelEvent
+[4.6.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.getOTVChannel
+[4.6.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.setOTVChannel
+[4.6.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.sendMsgToOTVWebApp
+[4.6.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onOTVWebAppMsg
 
+[4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
 [4.7.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayToken
 [4.7.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvReqPayTokenWithAuth
+[4.7.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.getOtvSaid
 
-[4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
-[4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.8]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.8-Vision-API
+[4.8.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.startFaceAnalysis
+[4.8.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.stopFaceAnalysis
 [4.8.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/vision.onFaceAnalysisResult
 
-[4.9.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAuthAppList
-[4.9.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAuthKey
-[4.9.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAppData
-[4.9.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAppSetFlag
+
+[4.9.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/stat.trackEvent
+
+[4.10.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAuthAppList
+[4.10.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAuthKey
+[4.10.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.delAppData
+[4.10.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/admin.getAppSetFlag
