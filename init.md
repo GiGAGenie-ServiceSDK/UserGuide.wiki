@@ -29,7 +29,10 @@
 <ul>
 <li>extra.sdkversion : String, Mandatory로 이용가이드 버전이 전달된다.</li>
 <li>extra.devicetype : String, Mandatory로 디바이스 유형이 전달된다. 디바이스 유형은 다음과 같다. (sdkversion 1.4에서 지원)
-<ul><li>extra.devicetype === ”GGENIE” : 기가지니</li></ul></li>
+<ul><li>extra.devicetype === ”GGENIE” : 기가지니</li>
+<li>extra.devicetype === "GGENIE2" : 기가지니2</li>
+<li>extra.devicetype === "GGENIELTE" : 기가지니LTE</li>
+</ul></li>
 <li>extra.displayflag : String, Mandatory로 해당 디바이스가 화면을 지원하는지 여부를 전달한다. “Y” 의 경우 display 가 지원되며, “N”의 경우 display가 지원되지 않는다. </li>
 </ul>
 </li>
