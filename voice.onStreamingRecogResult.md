@@ -28,16 +28,16 @@ gigagenie.voice.setStreamingRecognize(options,function(result_cd,result_msg,extr
 });
 
 //gigagenie.voice.onStreamingRecogResult
-Gigagenie.voice.onStreamingRecogResult=function(extra){
+gigagenie.voice.onStreamingRecogResult=function(extra){
     switch(extra.result){
-        case ‘text:
-            console.log(“Partial Result Received:”+extra.text);
+        case 'text':
+            console.log('Partial Result Received:'+extra.text);
             break;
-        case ‘endOfSegment:
-console.log(“Segment Final Result Received:”+extra.text);
+        case 'endOfSegment':
+            console.log('Segment Final Result Received:'+extra.text);
             break;
-        case ‘waitTimeout:
-console.log(“Streaming recognize mod has been unset”);
+        case 'waitTimeout':
+            console.log('Streaming recognize mod has been unset');
             break;
     }
 }
