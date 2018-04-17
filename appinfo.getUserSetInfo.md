@@ -35,10 +35,8 @@
 
 <pre><code>gigagenie.appinfo.getUserSetInfo (null,function(result_cd,result_msg,extra){
     if(result_cd===200){
-        var username=extra.name;
-        var telno=extra.telno;
         var address=extra.address;
-        console.log("Name:”+username+” telno:”+telno+” address:”+address);
+        console.log("address:”+address);
      } else {
         console.log("getUserInfo fail.”);
     }
