@@ -180,6 +180,46 @@
 [voice.onVocDomainTimeout][4.2.15]
 </td>
 </tr>
+<tr>
+<td>16</td>
+<td>스트리밍 음성인식 설정</td>
+<td>스트리밍 음성인식모드를 설정한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[voice.setStreamingRecognize][4.2.16]
+</td>
+</tr>
+<tr>
+<td>17</td>
+<td>스트리밍 음성인식 결과 수신</td>
+<td>2.16에서 설정된 mode에 따라 음성인식 결과를 전달한다.</td>
+<td>Native &rarr; Web</td>
+<td>
+
+[voice.onStreamingRecognize][4.2.17]
+</td>
+</tr>
+<tr>
+<td>18</td>
+<td>스트리밍 음성인식 모드 조회</td>
+<td>스트리밍 음성인식모드 상태를 확인한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[voice.checkStreamingRecognize][4.2.18]
+</td>
+</tr>
+<tr>
+<td>19</td>
+<td>KWS 상태 변경</td>
+<td>KWS 활성화 상태를 변경한다.</td>
+<td>Web &rarr; Native</td>
+<td>
+
+[voice.setKwsStatus][4.2.19]
+</td>
+</tr>
 </tbody>
 </table>
 
