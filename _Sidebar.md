@@ -38,7 +38,7 @@
   * [voice.setVoiceRecogDomain][4.2.14]
   * [voice.onVocDomainTimeout][4.2.15]
   * [voice.setStreamingRecognize][4.2.16]
-  * [voice.onStreamingRecogResult][4.2.17]
+  * [voice.onStreamingRecognize][4.2.17]
   * [voice.checkStreamingRecognize][4.2.18]
   * [voice.setKwsStatus][4.2.19]
 * **Call API**
@@ -133,7 +133,7 @@
 [4.2.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceRecogDomain
 [4.2.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVocDomainTimeout
 [4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
-[4.2.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onStreamingRecogResult
+[4.2.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onStreamingRecognize
 [4.2.18]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.checkStreamingRecognize
 [4.2.19]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setKwsStatus
 
