@@ -9,7 +9,7 @@
   * options.mode : Int, Mandatory로 다음의 값을 가진다.
   * options.mode=0: 스트리밍 음성인식 모드 해제
   * options.mode=1 : 마이크에서 캡쳐되는 음성 데이터로 스트리밍 음성인식 실행되며 마이크 입력이 waitthreshold 이하로 waittime 만큼 발생하면 onStreamingRecogResult 에 mute 이벤트를 전송한다. 이 모드는 명시적으로 스트리밍 음성인식모드를 해제 하지 않으면 음성인식이 종료되지 않는다.
-  * options.mode=2 : 마이크에서 waitthreshold 이상의 입력이 발생하면 음성인식을 시작하며, 마이크 입력이 waitthreshold 이하로 waittime만큼 발생하면 onStreamingRecogResult에 waitTimeout 이벤트를 전송한다. 이 모든 명시적으로 스트리밍 음성인식모드를 해제하지 않으면 음성인식이 종료되지 않는다.
+  * options.mode=2 : 마이크에서 waitthreshold 이상의 입력이 발생하면 음성인식을 시작하며, 마이크 입력이 waitthreshold 이하로 waittime만큼 발생하면 onStreamingRecogResult에 waitTimeout 이벤트를 전송한다. 이 모드는 명시적으로 스트리밍 음성인식모드를 해제하지 않으면 음성인식이 종료되지 않는다.
   * options.mode=3 : 마이크에서 waitthreshold 이상의 입력이 발생하면 음성인식을 시작하며, 마이크 입력이 waitthreshold 이하로 waittime만큼 발생하면 onStreamingRecogResult에 waitTimeout 이벤트를 전송한다. 이 경우 스트리밍 음성인식모드를 해제한다.
   * options.waittimeout : Int, Optional로 마이크 입력 대기 시간(밀리초) 이다. Waittimeout은 마이크 입력 대기 시간으로 waitthreshold이하로 마이크 입력이 waittimeout만큼 지속되는  경우gigagenie.voice.onStreammingRecogResult 에 waittimeout event가 발생된다. 
   * options.waitthreshold : Int, Optionl로 마이크 입력 대기 threashold 이다. 해당 값 이하로 마이크 입력이 waittimeout 만큼 지속되는 경우 gigagenie.voice.onStreammingRecogResult 에 waittimeout event가 발생된다. Default는 0이다.
