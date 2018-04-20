@@ -27,8 +27,8 @@ gigagenie.voice.setStreamingRecognize(options,function(result_cd,result_msg,extr
   };
 });
 
-//gigagenie.voice.onStreamingRecogResult
-gigagenie.voice.onStreamingRecogResult=function(extra){
+//gigagenie.voice.onStreamingRecognize
+gigagenie.voice.onStreamingRecognize=function(extra){
     switch(extra.result){
         case 'text':
             console.log('Partial Result Received:'+extra.text);
