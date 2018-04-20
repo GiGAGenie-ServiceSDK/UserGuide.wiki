@@ -1,6 +1,6 @@
 # 스트리밍음성인식 결과 수신 
 
-<h2>gigagenie.voice.onStreamingRecogResult</h2>
+<h2>gigagenie.voice.onStreamingRecognize</h2>
 
 [gigagenie.voice.setStreamingRecognize][4.2.16] 에서 설정된 mode에 따라 음성인식 결과를 전달해주는 콜백 API 이다. extra.result가 waittimeout일 경우 스트리밍음성인식모드가 해제된다. extra.result가 endOfSegment 가 발생하면 이후 음성인식된 결과는 새로운 text로 붙여져서 전달된다.
 
