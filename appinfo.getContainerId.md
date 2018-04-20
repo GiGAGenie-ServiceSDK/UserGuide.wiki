@@ -20,9 +20,7 @@
 <li>
 <p>extra 값에 다음이 설정되어 전달된다.</p>
 <ul>
-<li>extra.containerid: String, Mandatory 로 Container 의 ID 값이다.</li>
-<li>extra.deviceid: String, Mandatory 로 단말에 Unique 한 ID 값이다.</li>
-</ul>
+<li>extra.containerid: String, Mandatory 로 Container 의 ID 값이다.</li></ul>
 </li>
 <li>
 <p>사용 예</p>
