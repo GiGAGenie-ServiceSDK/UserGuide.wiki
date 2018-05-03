@@ -22,6 +22,6 @@
 * 사용 예 : [gigagenie.voice.onStreamingRecognize][4.2.17] 에서 같이 설명
 
 
-<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-2048/blob/master/README.md">(GiGA Genie 2048)</a>에서 확인 가능합니다</p>
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-2048">(GiGA Genie 2048)</a>에서 확인 가능합니다</p>
 
 [4.2.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onStreamingRecognize
