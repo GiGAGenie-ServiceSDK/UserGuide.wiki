@@ -43,4 +43,6 @@ gigagenie.voice.onStreamingRecognize=function(extra){
 }
 </code></pre>
 
+<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-2048">(GiGA Genie 2048)</a>에서 확인 가능합니다</p>
+
 [4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
