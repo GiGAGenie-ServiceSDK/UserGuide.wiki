@@ -9,7 +9,6 @@
   * [gigagenie.init][4.1.1]
   * [gigagenie.init.changeContainerId][4.1.2]
   * [gigagenie.init.onAppStatusChange][4.1.3]
-  * [gigagenie.init.getDeviceRegInfo][4.1.4]
   * [gigagenie.init.startBgAction][4.1.5]
   * [gigagenie.init.stopBgAction][4.1.6]
   * [gigagenie.init.checkBgAction][4.1.7]
