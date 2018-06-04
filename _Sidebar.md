@@ -36,10 +36,6 @@
   * [voice.onReqToneResults][4.2.13]
   * [voice.setVoiceRecogDomain][4.2.14]
   * [voice.onVocDomainTimeout][4.2.15]
-  * [voice.setStreamingRecognize][4.2.16]
-  * [voice.onStreamingRecognize][4.2.17]
-  * [voice.checkStreamingRecognize][4.2.18]
-  * [voice.setKwsStatus][4.2.19]
 * **Call API**
   * [call.requestCall][4.3.1]
 * **데이터 관리**
