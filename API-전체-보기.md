@@ -5,18 +5,17 @@
 |1|API 초기화| GiGA Genie Service API 를 초기화 한다. | Web &rarr; Native | [gigagenie.init][4.1.1] |
 |2|화자인식된 ContainerId로 변경|화자인식된 ContainerId로 App 실행 환경을 변경한다. | Web &rarr; Native | [gigagenie.init.changeContainerId][4.1.2]|
 |3|Application Pause/Resume Event API|어플리케이션이 Pause 되거나 Resume 될 경우에 이벤트를 알려준다. |Native &rarr; Web | [gigagenie.init.onAppStatusChange][4.1.3] |
-|4|단말 등록 정보 조회 |단말 등록 정보를 조회한다.|Web &rarr; Native | [gigagenie.init.getDeviceRegInfo][4.1.4] |
-|5|Background Action<br>실행|Full/Overlay ActionCode에서 실행중인 웹에서 Background Action 을 실행한다.|Web &rarr; Native | [gigagenie.init.startBgAction][4.1.5] |
-|6|Background Action<br>중지 |Full/Overlay ActionCode에서 실행중인 웹에서 실행중인 Background Action 을 중지한다.|Web &rarr; Native | [gigagenie.init.stopBgAction][4.1.6] |
-|7|Background Action<br>확인 |Full/Overlay ActionCode에서 현재 실행중인 background action 을 조회한다.|Web &rarr; Native | [gigagenie.init.checkBgAction][4.1.7] |
-|8|Foreground Action<br>실행 |Background 에서 실행중인 웹에서 Foreground action을 실행한다.|Web &rarr; Native | [gigagenie.init.startFgAction][4.1.8] |
-|9|Foreground Action<br>중지 |Background 에서 실행중인 웹에서 Foreground action을 중지한다.|Web &rarr; Native | [gigagenie.init.stopFgAction][4.1.9] |
-|10|Foreground Action<br>확인 |Background 에서 실행중인 웹에서 Foreground action을 조회한다.|Web &rarr; Native | [gigagenie.init.checkFgAction][4.1.10] |
-|11|Foreground 함수 호출 |Background Action 에서 Foreground 에 등록된 gigagenie.init.onFgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.fgCall][4.1.11] |
-|12|Foreground 호출 함수 등록 |11번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onFgCall][4.1.12] |
-|13|Background 함수 호출|Foreground Action 에서 Background 에 등록된 gigagenie.init.onBgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.bgCall][4.1.13] |
-|14|Background 호출 함수 등록 |13번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onBgCall][4.1.14] |
-|15|다른 app 호출|다른 app 을 호출한다.|Web &rarr; Native | [gigagenie.init.runApp][4.1.15] |
+|4|Background Action<br>실행|Full/Overlay ActionCode에서 실행중인 웹에서 Background Action 을 실행한다.|Web &rarr; Native | [gigagenie.init.startBgAction][4.1.5] |
+|5|Background Action<br>중지 |Full/Overlay ActionCode에서 실행중인 웹에서 실행중인 Background Action 을 중지한다.|Web &rarr; Native | [gigagenie.init.stopBgAction][4.1.6] |
+|6|Background Action<br>확인 |Full/Overlay ActionCode에서 현재 실행중인 background action 을 조회한다.|Web &rarr; Native | [gigagenie.init.checkBgAction][4.1.7] |
+|7|Foreground Action<br>실행 |Background 에서 실행중인 웹에서 Foreground action을 실행한다.|Web &rarr; Native | [gigagenie.init.startFgAction][4.1.8] |
+|8|Foreground Action<br>중지 |Background 에서 실행중인 웹에서 Foreground action을 중지한다.|Web &rarr; Native | [gigagenie.init.stopFgAction][4.1.9] |
+|9|Foreground Action<br>확인 |Background 에서 실행중인 웹에서 Foreground action을 조회한다.|Web &rarr; Native | [gigagenie.init.checkFgAction][4.1.10] |
+|10|Foreground 함수 호출 |Background Action 에서 Foreground 에 등록된 gigagenie.init.onFgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.fgCall][4.1.11] |
+|11|Foreground 호출 함수 등록 |11번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onFgCall][4.1.12] |
+|12|Background 함수 호출|Foreground Action 에서 Background 에 등록된 gigagenie.init.onBgCall 함수를 호출한다.|Web &rarr; Native | [gigagenie.init.bgCall][4.1.13] |
+|13|Background 호출 함수 등록 |13번에서 호출되기 위한 Foreground Action의 함수를 등록한다|Native &rarr; Web | [gigagenie.init.onBgCall][4.1.14] |
+|14|다른 app 호출|다른 app 을 호출한다.|Web &rarr; Native | [gigagenie.init.runApp][4.1.15] |
 
 <h2>2. Voice API 리스트 정보 (Namespace: gigagenie.voice)</h2>
 <table>
