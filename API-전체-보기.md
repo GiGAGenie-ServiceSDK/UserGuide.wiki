@@ -732,7 +732,6 @@
 [4.1.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init
 [4.1.2]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.changeContainerId
 [4.1.3]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.onAppStatusChange
-[4.1.4]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.getDeviceRegInfo
 [4.1.5]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.startBgAction
 [4.1.6]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.stopBgAction
 [4.1.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/init.checkBgAction
