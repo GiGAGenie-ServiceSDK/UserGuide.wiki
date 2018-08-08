@@ -26,7 +26,8 @@
 <li>[P4] : 500ms의 묵음을 삽입한다.</li>
 <li>[P5] : 1000ms(1초)의 묵음을 삽입한다.</li>
 <li>[P6] : 2000ms(2초)의 묵음을 삽입한다.</li>
-<li>[LANG-EN]English[/LANG-EN] : 영어 발음으로 TTS를 출력한다.(예: 사과는 영어로 [LANG-EN]apple[/LANG-EN] 입니다)</li>
+<li>[LANG-EN]English[/LANG-EN] : 영어 발음으로 TTS를 출력한다.
+(예: "사과는 영어로 [LANG-EN]apple[/LANG-EN] 입니다")</li>
 <li>[LANG-CN]中文[/LANG-CN] : 중국어 발음으로 TTS를 출력한다.</li>
 <li>[LANG-JP]日本語[/LANG-JP] : 일본어 발음으로 TTS를 출력한다.</li>
 </ul>
