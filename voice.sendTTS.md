@@ -23,6 +23,12 @@
 <li>[P1] : 100ms의 묵음을 삽입한다.</li>
 <li>[P2] : 200ms의 묵음을 삽입한다.</li>
 <li>[P3] : 300ms의 묵음을 삽입한다.</li>
+<li>[P4] : 500ms의 묵음을 삽입한다.</li>
+<li>[P5] : 1000ms(1초)의 묵음을 삽입한다.</li>
+<li>[P6] : 2000ms(2초)의 묵음을 삽입한다.</li>
+<li>[LANG-EN]English[/LANG-EN] : 영어 발음으로 TTS를 출력한다.(예: 사과는 영어로 [LANG-EN]apple[/LANG-EN] 입니다)</li>
+<li>[LANG-CN]中文[/LANG-CN] : 중국어 발음으로 TTS를 출력한다.</li>
+<li>[LANG-JP]日本語[/LANG-JP] : 일본어 발음으로 TTS를 출력한다.</li>
 </ul>
 <li>options.language : Number, Optional 으로, 재생할 언어를 설정한다. 이 값이 설정되어 있지 않으면 기본으로 한국어를 설정한다.
 <ul>
