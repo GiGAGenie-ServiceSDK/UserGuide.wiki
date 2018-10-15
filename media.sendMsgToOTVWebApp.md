@@ -32,7 +32,7 @@ message: 보내고자 하는 메시지([OTV WebApp Message 정의][Appendix] 에
 var options={};
 options.appid=’123123’;
 options.message=’webapp.home’;
-gigagenie.media.setMsgToOTVWebApp(options,function(result_cd,result_msg,extra){
+gigagenie.media.sendMsgToOTVWebApp(options,function(result_cd,result_msg,extra){
   if(result_cd===200){
     console.log(‘Send Msg Success’);
   };
