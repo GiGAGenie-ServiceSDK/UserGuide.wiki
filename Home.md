@@ -25,6 +25,8 @@
 
 ※ 개발자 모드는 BaseURLTB 로 연결됩니다. (개발자 모드를 해제하면 BaseURL 로 연결됩니다.)
 
+**<h4>[기가지니 1/2의 경우]</h4>**
+
 1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
@@ -55,3 +57,26 @@
 
     ![developermode_release](https://user-images.githubusercontent.com/32326946/30959727-fe2b348e-a47b-11e7-8bb7-d85fe1233a50.png)
 
+**<h4>[기가지니 LTE의 경우]</h4>**
+1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
+ 
+2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
+ 
+    * 예시) "기가지니, 개발자모드"
+ 
+3. 기가지니 LTE와 페어링 된 휴대 단말로 기가지니 푸시가 전송됩니다.
+ 
+4. 푸시 메시지를 선택하면 개발자모드 실행을 위한 AppID 입력창이 보입니다. 발급받은 AppID를 입력하세요.
+
+<img src="https://user-images.githubusercontent.com/32185875/51165694-779e8b80-18e4-11e9-8a9c-0489fb90f11e.png" width="400" height="510">
+
+
+    1. 위아래 방향키로 K, E, T를 선택할 수 있습니다.
+
+    ② 숫자키로 7자리 숫자를 입력합니다. 잘못 입력할 경우 좌측 방향키로 수정할 수 있습니다.
+
+    ③ '계속'을 눌러 개발자모드 인증을 시작합니다.
+
+
+
+![auth_result_phone](https://user-images.githubusercontent.com/32185875/51165699-7bcaa900-18e4-11e9-9639-efe399019189.png)
