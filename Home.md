@@ -25,8 +25,6 @@
 
 ※ 개발자 모드는 BaseURLTB 로 연결됩니다. (개발자 모드를 해제하면 BaseURL 로 연결됩니다.)
 
-**<h4>[기가지니 1/2의 경우]</h4>**
-
 1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
@@ -56,31 +54,3 @@
     * 예시) "기가지니, 개발자모드 해제"
 
     ![developermode_release](https://user-images.githubusercontent.com/32326946/30959727-fe2b348e-a47b-11e7-8bb7-d85fe1233a50.png)
-
-**<h4>[기가지니 LTE의 경우]</h4>**
-1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
- 
-2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
- 
-    * 예시) "기가지니, 개발자모드"
- 
-3. 기가지니 LTE와 페어링 된 휴대 단말로 기가지니 푸시가 전송됩니다.
- 
-4. 푸시 메시지를 선택하면 개발자모드 실행을 위한 AppID 입력창이 보입니다. 발급받은 AppID를 입력하세요.
-
-    <img src="https://user-images.githubusercontent.com/32185875/51165694-779e8b80-18e4-11e9-8a9c-0489fb90f11e.png" width="400" height="510">
-
-    ① 드롭다운 박스를 펼쳐 K, E, T를 선택할 수 있습니다.
-
-    ② 7자리 숫자를 입력합니다.
-
-    ③ '인증코드 발급' 버튼을 눌러 개발자 모드 인증을 시작합니다.
-
-5. 화면에 보이는 인증코드를 3분 안에 개발자센터에 입력하세요.
-
-    <img src="https://user-images.githubusercontent.com/32185875/51165699-7bcaa900-18e4-11e9-9639-efe399019189.png" width="350" height="500">
-
-6. 인증 되었습니다. 이제 통합개발환경 페이지로 이동하여 웹 환경에서 쉽게 디버깅 해보세요.
-
-7. 개발자 모드를 해제하고 싶다면? 발화로 “개발자모드 해제”를 하면 됩니다.
-    * 예시) "기가지니, 개발자모드 해제"
