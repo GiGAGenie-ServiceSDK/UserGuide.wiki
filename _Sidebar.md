@@ -2,6 +2,7 @@
 * [개요][1. 개요]
 * [일반사항][2. 일반사항]
 * [참고사항][5. 참고사항]
+* [통합개발환경][8. 통합개발환경]
 * [Appendix][6. 별첨]
 * [PDF 이용가이드][7. PDF 이용가이드]
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
@@ -206,3 +207,4 @@
 [5. 참고사항]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD
 [6. 별첨]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/Appendix
 [7. PDF 이용가이드]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/blob/master/GiGA%20Genie%20Service%20SDK%20Guide_v1.4.pdf
+[8. 통합개발환경]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/%ED%86%B5%ED%95%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD
