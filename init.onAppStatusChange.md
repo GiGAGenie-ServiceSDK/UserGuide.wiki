@@ -41,16 +41,20 @@ extra.muteFlag=1: mute 상태 (음악 등 재생 불가)
     console.log(`onAppStatusChange: status=${extra.changeStatus}, mute=${extra.muteFlag}`);
     if (extra.changeStatus == 0) {
         if (extra.muteFlag == true) {
+
             // TODO: 일반적으로 서비스 종료 권고
             gigagenie.voice.svcFinished(null, function(result_cd, result_msg) {
                 console.log(`Function svcFinished : ${result_cd}, ${result_msg}`);
             });
             return;
+
         } else {
             // TODO: Media Contents Resume
-           }
+
+        }
     } else {
         // TODO: Media Contents Pause
+
     }
 }
 </code></pre>
