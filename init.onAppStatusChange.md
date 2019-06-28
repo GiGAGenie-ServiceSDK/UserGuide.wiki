@@ -39,6 +39,7 @@ extra.muteFlag=1: mute 상태 (음악 등 재생 불가)
 
 <pre><code>gigagenie.init.onAppStatusChange = function(extra) {
     console.log(`onAppStatusChange: status=${extra.changeStatus}, mute=${extra.muteFlag}`);
+
     if (extra.changeStatus == 0) {
         if (extra.muteFlag == true) {
 
