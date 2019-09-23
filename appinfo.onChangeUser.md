@@ -1,6 +1,6 @@
 # 계정변경 Event 수신
 
-<h2> gigagenie.appinfo.onChangeUser</h2>
+## ~~gigagenie.appinfo.onChangeUser~~ _(Deprecated)_
 
 계정변경 이벤트를 수신한다. 3rd Party App 이 실행중일 때, 발화로 계정변경을 하였을 경우 이벤트가 전달된다. [init.changeContainerId][4.1.2] 실행시에 본 이벤트는 발생하지 않는다. 다음의 콜백 함수를 구현한다.
 <ul>
@@ -25,7 +25,7 @@ extra.eventType : String, Mandatory로 계정변경 유형이다. 계정 변경 
 
 <pre><code>//callback 방식
 gigagenie.appinfo.onChangeUser=function(extra){
-    console.log(‘Changed User:”+extra.changedContainerId);
+    console.log('Changed User:'+extra.changedContainerId);
 });
 </code></pre>
 
