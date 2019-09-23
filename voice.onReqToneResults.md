@@ -1,6 +1,6 @@
 # 화자식별 목소리 등록 이벤트 수신 API
 
-<h2> gigagenie.voice.onReqToneResults</h2>
+## ~~gigagenie.voice.onReqToneResults~~ _(Deprecated)_
 
 <p>화자인식(식별/인증) 목소리 등록 요청 Push 를 보내고 해당 결과를 수신하는 콜백이다.</p>
 <ul>
