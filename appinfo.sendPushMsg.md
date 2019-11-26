@@ -5,7 +5,8 @@
 해당 GiGA Genie 에 등록된 GiGA Genie Companion App 에 Push 메시지를 보낸다. Push 메시지는 모바일 단말에 푸시 팝업이 보여지며 해당 팝업 클릭시 해당 msg(URL)로 모바일 단말의 웹브라우저를 실행시킨다.
 
 **※ 주의 ※**
-기가지니 단말과 기가지니 앱이 **페어링 되어 있어야 가능합니다.**
+
+==기가지니 단말과 기가지니 앱이 **페어링 되어 있어야 가능합니다.**==
 페어링이 되어 있지 않을 경우 페어링 요청하는 팝업을 띄워 주세요.
 페어링 유무는 [appinfo.getUserInfo](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getUserInfo)의 `extra.registwithapp`으로 확인하실 수 있습니다.
 
@@ -14,13 +15,14 @@
   - options.target : String, Mandatory 로 다음을 설정한다.
     - COMP_APP: 해당 G-Box 에 연계된 Companion App 을 타겟으로 한다.
   - options.msgtype: String, Mandatory 로 다음을 설정한다.
-    - EXEC_WEB : Web Browser 의 URL 에 해당 msg 를 전달-실행한다.
-    - EXEC_CALL : 모바일 통화연결 요청 Push 를 전송한다.
-    - EXEC_TONE : 화자식별/ 등록 요청한다.
+    - EXEC_WEB: Web Browser 의 URL 에 해당 msg 를 전달-실행한다.
+    - EXEC_CALL: 모바일 통화연결 요청 Push 를 전송한다.
+    - EXEC_TONE: 화자식별/ 등록 요청한다.
     - EXEC_AGREE: 기가지니 홈 화면으로 이동하는 Push를 보낸다.
     - EXEC_BANK: 기가지니앱 뱅크 화면으로 이동하는 Push를 보낸다.
-  - options.msg : String, Mandatory로 보내고자 하는 msg이다. EXEC_WEB 의 경우 web url 을, EXEC_CALL 의 경우 통화에 설정할 전화번호를 설정한다.
-  - options.popuptext : String, Optional 로 팝업 문구이다. (android만 적용됨), null일 경우 Default 메시지가 전달된다.
+  - options.msg: String, Mandatory로 보내고자 하는 msg이다. EXEC_WEB 의 경우 web url 을, EXEC_CALL 의 경우 통화에 설정할 전화번호를 설정한다.
+  - options.popuptext: String, Optional 로 팝업 문구이다. (android만 적용됨), null일 경우 Default 메시지가 전달된다.
+  - options.saveYN: String, Optional로 GApp 푸시 알림함 저장 여부이다. Default 값은 Y이다.
 - result_cd 는 다음과 같이 정의된다.
   - 200: 성공
   - 500: 시스템 Error
