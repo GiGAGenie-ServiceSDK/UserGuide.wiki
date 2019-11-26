@@ -6,7 +6,7 @@
 
 **※ 주의 ※**
 
-==기가지니 단말과 기가지니 앱이 **페어링 되어 있어야 가능합니다.**==
+기가지니 단말과 기가지니 앱이 **페어링 되어 있어야 가능합니다.**
 페어링이 되어 있지 않을 경우 페어링 요청하는 팝업을 띄워 주세요.
 페어링 유무는 [appinfo.getUserInfo](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/appinfo.getUserInfo)의 `extra.registwithapp`으로 확인하실 수 있습니다.
 
