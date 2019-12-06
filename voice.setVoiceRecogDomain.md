@@ -11,13 +11,7 @@
 options는 다음과 같이 설정한다.
 <ul>
 <li>
-<p>options.domainCode : Number, Mandatory 다음의 값을 가진다.</p>
-<ul>
-<li>options.domainCode = 0 : 공통</li>
-<li>options.domainCode = 1 : 금융</li>
-<li>options.domainCode = 2 : 비밀번호</li>
-<li>options.domainCode = 3 : 전화번호 </li>
-</ul>
+<p>options.serviceCode: Number, 3rd party 서비스와 매핑되는 서비스 코드
 </li>
 </ul>
 <li>
@@ -36,7 +30,7 @@ options는 다음과 같이 설정한다.
 
 <pre><code>//callback 방식
 var options={};
-options.domainCode=1;
+options.serviceCode=0000000000; // 서비스 코드 예시
 gigagenie.voice.setVoiceRecogDomain(options,function(result_cd,result_msg,extra){
     if(result_cd===200){
         console.log("Keyword setting is success.");
