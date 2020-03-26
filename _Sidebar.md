@@ -124,7 +124,7 @@
 [4.2.10]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceFilter
 [4.2.11]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.resetVoiceFilter
 [4.2.12]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVoiceFilterMsg
-[4.2.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onReqToneResults
+[4.2.13]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onRegToneResults
 [4.2.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setVoiceRecogDomain
 [4.2.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.onVocDomainTimeout
 [4.2.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/voice.setStreamingRecognize
