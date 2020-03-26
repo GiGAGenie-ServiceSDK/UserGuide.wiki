@@ -33,7 +33,7 @@
   * [voice.setVoiceFilter][4.2.10]
   * [voice.resetVoiceFilter][4.2.11]
   * [voice.onVoiceFilterMsg][4.2.12]
-  * ~~[voice.onReqToneResults][4.2.13]~~ _(Deprecated)_
+  * [voice.onRegToneResults][4.2.13]
   * [voice.setVoiceRecogDomain][4.2.14]
   * [voice.onVocDomainTimeout][4.2.15]
 * **Call API**
