@@ -6,6 +6,7 @@
 - 사용자에게 음성 안내 후 음성 인식을 진행
 - TTS 출력 중 stopTTS를 수신하면 TTS와 음성인식 모두 종료
 - 음성 인식이 진행되면 해당 음성 인식을 종료할 수 없음(Timeout처리됨)
+- **해당 API의 `ttslanguage` 와 `voicelanguage` 는 셋탑형 단말에서만 지원됨(LTE 단말에서는 미지원)**
 
 <br>
 
