@@ -1,37 +1,41 @@
-# Background Action실행 
+# gigagenie.init.startBgAction
 
-<h2> gigagenie.init.startBgAction </h2>
+## API 설명
 
-<p>Full/Overlay ActionCode에서 실행중인 웹에서 Background Action 을 실행한다. 기존에 Background에서 실행되고 있는 action이 있으면 중지되고 새로운 action으로 실행된다. </p>
-<ul>
-<li>
-<p>function startBgAction(options,callback)</p>
-</li>
-<li>
-<p>options 은 다음과 같이 설정한다.</p>
-<ul>
-<li>options.actionCode : String, Optional로 실행하고자 하는 actionCode</li>
-<li>options.serviceOptions : Key-Value 형태의 JSON 객체로 action 실행시 get parameter로 전달하고자 하는 옵션값이다.</li>
-</ul>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 시작 성공</li>
-<li>404: 해당 actionCode가 존재하지 않음</li>
-<li>405: Background 로 동작하는 actionCode아님</li>
-</ul>
-</li>
-<li>
-<p>사용 예 </p>
-</li>
-<pre><code>
-//callback 방식
-var options={};
-options.actionCode=”startBackground”;
-gigagenie.init.startBgAction(options,function(result_cd,result_msg,extra){
-  if(result_cd===200){
-    console.log("Background Service Started”);
-  };
+- **Background Action실행 API**
+- Full/Overlay ActionCode에서 실행중인 웹에서 Background Action 을 실행
+- **기존에 Background에서 중인 action이 있다면 중지되고 새로운 action이 실행됨**
+
+<br>
+
+## API 구조
+
+- function startBgAction(options,callback)
+- `options`
+  - `actionCode`: (String, Optional) 실행할 actionCode
+  - `serviceOptions`: (JSONObject, Optional) action 실행시 get parameter로 전달할 옵션
+- `result_cd`
+  - `200`: 성공
+  - `404`: 존재하지 않는 actionCode
+  - `405`: Background로 동작하는 actionCode가 아님
+- `extra`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+options.actionCode = "startBackground";
+gigagenie.init.startBgAction(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("Background Service Started");
+    } else {
+        console.log("startBgAction is fail.");
+        console.log("result_cd: " + extra.result_cd);
+    }
 });
-</code></pre>
+```
+
