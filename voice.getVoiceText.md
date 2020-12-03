@@ -34,7 +34,7 @@
     - `1`: 영어
     - `2`: 중국어
     - `3`: 일본어
-  - `timeout`: *(Number, Optional)* 음성 인식 대기 시간(초)을 설정 **(default 15초, 최대 15초 이하)**
+  - `timeout`: *(Number, Optional)* 음성 인식 대기 시간(초)을 설정 **(default 7초, 최대 7초 이하만 지원하며 voicemsg 재생 종료 이후부터 count)**
   - `text`: *(String, Optional)* 음성 인식의 정확도를 계산하기 위해 인식되어야 하는 Text **(영어만 지원)**
 - `result_cd`
   - `200`: 음성인식 성공, `extra.voicetext` 에 인식된 결과가 전달됨
