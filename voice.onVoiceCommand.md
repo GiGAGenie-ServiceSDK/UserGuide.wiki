@@ -18,14 +18,14 @@
 
 - function setKwsVoiceRecv(options,callback)
 - `options`
-- `flag`: (Int, Mandatory) 음성 인식 모드 선택
-  - `0`: OTV 채널 실행으로 변경
-  - `1`: Container App에서 음성선택번호 및 확인/취소 수신
+  - `flag`: (Int, Mandatory) 음성 인식 모드 선택
+    - `0`: OTV 채널 실행으로 변경
+    - `1`: Container App에서 음성선택번호 및 확인/취소 수신
 - `result_cd`
-- `200`: 성공
-  - `500`: 시스템 에러
-- `extra`
-  - null
+  - `200`: 성공
+    - `500`: 시스템 에러
+  - `extra`
+    - null
 
 <br>
 
