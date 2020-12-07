@@ -1,37 +1,37 @@
-# TTS 중단 API 
+# gigagenie.voice.stopTTS
 
-<h2> gigagenie.voice.stopTTS </h2>
+## API 설명
 
-<p>TTS 를 중단한다. 음성인식도 중지된다.</p>
-<ul>
-<li>
-<p>function stopTTS(options,callback)</p>
-</li>
-<li>
-<p>options 은 null 이다.</p>
-</li>
-<li>
-<p>extra 값은 null 이다.</p>
-</li>
-<li>result_cd에 다음의 값이 전달된다.</li>
-<ul>
-<li>200 : 중단 성공</li>
-<li>404 : TTS, 음성인식 실행중이 아님</li>
-<li>500 : 실행 오류</li>
-</ul>
-<li>
-<p>사용 예</p>
-</li>
-</ul>
+- **TTS 중단 API**
+- TTS와 음성 인식 모두를 중지시킴
 
-<pre><code>//callback 방식
-gigagenie.voice.stopTTS(null,function(result_cd,result_msg,extra){
-    if(result_cd===200){
+<br>
+
+## API 구조
+
+- function stopTTS(options,callback)
+- `options`
+  - null
+- `extra`
+  - null
+- `result_cd`
+  - `200`: 중단 성공
+  - `404`: TTS, 음성인식 실행 중이 아님
+  - `500`: 실행 오류
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback
+gigagenie.voice.stopTTS(null, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
         //do next action
     } else {
         //result_cd, result_msg 오류 전달
     };
 });
-</code></pre>
+```
 
-<p> 활용 예제는 <a href="https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine">(GiGA Genie 구구단)</a>에서 확인 가능합니다</p>
+활용 예제는 [(GiGA Genie 구구단)](https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine)에서 확인 가능합니다.
