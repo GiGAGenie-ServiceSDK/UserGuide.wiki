@@ -1,39 +1,45 @@
-# ContainerId 조회 API
+# gigagenie.appinfo.getContainerId
 
-<h2>gigagenie.appinfo.getContainerId</h2>
+## API 설명
 
-<p>해당 앱에 대한 G-Box 의 ContainerId 를 조회한다.</p>
-<ul>
-<li>
-<p>function getContainerId(options,callback)</p>
-</li>
-<li>
-<p>options 은 null 이다.</p>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>extra 값에 다음이 설정되어 전달된다.</p>
-<ul>
-<li>extra.containerid: String, Mandatory 로 Container 의 ID 값이다.</li></ul>
-</li>
-<li>
-<p>사용 예</p>
-</li>
-</ul>
+- **ContainerId 조회 API**
+- 해당 앱에 대한 G-Box 의 ContainerId 를 조회함
 
-<pre><code>//callback 방식
-var options={};
-gigagenie.appinfo.getContainerId(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-        console.log(&quot;The container id is &quot; + extra.containerid);
+<br>
+
+## API 구조
+
+- function getContainerId(options,callback)
+- `options`
+  - null
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - `containerid`: (String) Container 의 ID 값
+  - `deviceid`: (String) 단말에 Unique 한 ID 값
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+gigagenie.appinfo.getContainerId(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("The container id is " + extra.containerid);
+        console.log("The device id is " + extra.deviceid);
     } else {
-        console.log(&quot;getContainerId is fail.&quot;);
+        console.log("getContainerId is fail.");
     }
 });
-</code></pre>
+// promise 방식
+var options = {};
+gigagenie.appinfo.getContainerId(options).then(function (extra) {
+    console.log("The container id is " + extra.containerid);
+    console.log("The device id is " + extra.deviceid);
+}).catch(function (result_cd, result_msg, extra) {
+    console.log("getContainerId is fail.");
+})
+```
