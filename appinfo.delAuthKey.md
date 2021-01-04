@@ -1,41 +1,43 @@
-# AuthKey 삭제 API
+# gigagenie.appinfo.delAuthKey
 
-<h2>gigagenie.appinfo.delAuthKey </h2>
+## API 설명
 
-<p>해당 앱에 대한 G-Box 의 AuthKey 를 삭제한다.</p>
-<ul>
-<li>
-<p>function delAuthKey(options,callback)</p>
-</li>
-<li>
-<p>options 은 null 이다.</p>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>사용 예</p>
-</li>
-</ul>
+- **AuthKey 삭제 API**
+- 해당 앱에 대한 G-Box의 AuthKey를 삭제함
 
-<pre><code>//callback 방식
-var options={};
-gigagenie.appinfo.delAuthKey(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-        console.log(&quot;AuthKey Deleting is Success&quot;);
+<br>
+
+## API 구조
+
+- function delAuthKey(options,callback)
+- `options`
+  - null
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+gigagenie.appinfo.delAuthKey(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("AuthKey Deleting is Success");
     } else {
-        console.log(&quot;AuthKey Deleting is fail.&quot;);
+        console.log("AuthKey Deleting is fail.");
     }
 });
-//promise 방식
-var options={};
-gigagenie.appinfo.setAuthKey(options).then(function(extra){
-        console.log(&quot;AuthKey Deleting is Success&quot;);
-}).catch(function(result_cd,result_msg,extra){
-        console.log(&quot;AuthKey Deleting is fail.&quot;);
+// promise 방식
+var options = {};
+gigagenie.appinfo.setAuthKey(options).then(function (extra) {
+    console.log("AuthKey Deleting is Success");
+}).catch(function (result_cd, result_msg, extra) {
+    console.log("AuthKey Deleting is fail.");
 })
-</code></pre>
+```
+
