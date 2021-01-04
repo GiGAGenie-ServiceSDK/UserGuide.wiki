@@ -1,13 +1,24 @@
-# 계정등록을 위한 모바일 QR 코드 출력 해제
+# gigagenie.appinfo.clearRegistUI
 
-<h2>gigagenie.appinfo.clearRegistUI</h2>
+## API 설명
 
-출력된 QR코드를 해제한다.
+- **계정 등록을 위한 모바일 QR 코드 출력 해제 API**
+- 출력된 QR코드 뷰를 해제함
 
-* function clearRegistUI()  
-* options은 null이다.  
-* 사용 예
-<pre><code>
-//callback 방식
+<br>
+
+## API 구조
+
+- function clearRegistUI()
+- `options`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
 gigagenie.appinfo.clearRegistUI();
-</code><pre>
+```
+
