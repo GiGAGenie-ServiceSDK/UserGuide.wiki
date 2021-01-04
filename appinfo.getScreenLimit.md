@@ -1,39 +1,35 @@
-# Screen 제한 조회 API
+# gigagenie.appinfo.getScreenLimit
 
-<h2>gigagenie.appinfo.getScreenLimit </h2>
+## API 설명
 
-<p>Screen 이용 제한 상태를 조회한다.</p>
-<ul>
-<li>
-<p>function getScreenLimit(options,callback)</p>
-</li>
-<li>
-<p>options 은 null 이다.</p>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>extra에는 다음의 값이 전달된다.</p>
-<ul>
-<li>limit : true이면 Screen 이용 불가 상태(대기모드에서 호출)</li>
-</ul>
-</li>
-<li>
-<p>사용 예</p>
-</li>
-</ul>
-<pre><code>//callback 방식
-var options={};
-gigagenie.appinfo.getScreenLimit(options,function(result_cd,result_msg,extra){
-    if(result_cd===200 && extra.limit==true){
-        console.log(&quot;Display is avaliable&quot;);
+- **Screen 제한 조회 API**
+- Screen 이용 제한 상태를 조회함
+
+<br>
+
+## API 구조
+
+- function getScreenLimit(options,callback)
+- `options`
+  - null
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - `limit`: (Boolean) true일 경우 Screen 이용 불가 상태(GBox가 대기 모드이거나 LTE 단말의 경우 true를 전달함)
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+gigagenie.appinfo.getScreenLimit(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200 && extra.limit == true) {
+        console.log("Display is avaliable");
     } else {
-        console.log(&quot;getDisplayAvailable is fail.&quot;);
+        console.log("getDisplayAvailable is fail.");
     }
 });
-</code></pre>
+```
