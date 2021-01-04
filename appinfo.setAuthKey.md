@@ -1,54 +1,53 @@
-# AuthKey 설정 API
+# gigagenie.appinfo.setAuthKey
 
-<h2> gigagenie.appinfo.setAuthKey </h2>
+## API 설명
 
-<p>해당 앱에 대한 G-Box 의 AuthKey 를 설정한다.</p>
-<ul>
-<li>
-<p>function setAuthKey(options,callback)</p>
-</li>
-<li>
-<p>options 은 다음과 같다.</p>
-<ul>
-<li>options.authkey : String, Mandatory 로 설정하고자 하는 authkey 이다. (자리수 제한 있음:256Byte, 2048Bit)</li>
-<li>options.duetime : String, Optional 로 설정하고자 하는 authkey 의 만료 시간이다. (형식: YYYYMMDDhhmmss, 20170519184202)</li>
-</ul>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>400: authkey 제한 초과</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>사용 예</p>
-</li>
-</ul>
+- **AuthKey 설정 API**
+- 해당 앱에 대한 G-Box 의 AuthKey를 설정함
 
-<pre><code>//callback 방식
-var options={};
-options.authkey=’asdasldkjalskdasd’;
-options.duetime=’20180519184202’;
-gigagenie.appinfo.setAuthKey(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-        console.log(&quot;AuthKey Set is Success&quot;);
+<br>
+
+## API 구조
+
+- function setAuthKey(options,callback)
+- `options`
+  - `authkey`: (String, Mandatory) 설정하려는 authkey(자리수 제한: 256Byte, 2048Bit)
+  - `duetime`: (String, Optional) 설정하려는 authkey의 만료 시간(형식: YYYYMMDDhhmmss, 20170519184202)
+- `result_cd`
+  - `200`: 성공
+  - `400`: authkey 제한 초과
+  - `500`: 시스템 Error
+- `extra`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+options.authkey = 'asdasldkjalskdasd';
+options.duetime = '20180519184202';
+gigagenie.appinfo.setAuthKey(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("AuthKey Set is Success");
     } else {
-        console.log(&quot;AuthKey Set is fail.&quot;);
+        console.log("AuthKey Set is fail.");
     }
 });
-//promise 방식
-var options={};
-options.authkey=’asdasldkjalskdasd’;
-options.duetime=’20180519184202’;
-gigagenie.appinfo.setAuthKey(options).then(function(extra){
-        console.log(&quot;AuthKey Set is Success&quot;);
-}).catch(function(result_cd,result_msg,extra){
-    if(result_cd===400){
-        console.log(&quot;AuthKey Size exceeded.&quot;);
+// promise 방식
+var options = {};
+options.authkey = 'asdasldkjalskdasd';
+options.duetime = '20180519184202';
+gigagenie.appinfo.setAuthKey(options).then(function (extra) {
+    console.log("AuthKey Set is Success");
+}).catch(function (result_cd, result_msg, extra) {
+    if (result_cd === 400) {
+        console.log("AuthKey Size exceeded.");
     } else {
-        console.log(&quot;AuthKey Set is fail.&quot;);
+        console.log("AuthKey Set is fail.");
     }
 })
-</code></pre>
+```
+
