@@ -1,46 +1,37 @@
-# Channel 제거
+# gigagenie.media.destroyChannel
 
-<h2>gigagenie.media.destroyChannel</h2>
+## API 설명
 
-[media.createChannel][4.6.7] 에서 생성한 Channel을 제거한다. 
+- **Channel 제거 API**
+- `media.createChannel` 에서 생성한 Channel을 제거함
 
-<ul>
-<li>
-<p>function destroyChannel(options,callback)</p>
-</li>
-<li>
-<p>options은 다음과 같다.</p>
-<ul>
-<li>
+<br>
 
-options.channeltype: [media.createChannel][4.6.7] 에서 생성한 channel type이다.</li>
-<li>
+## API 구조
 
-options.sessionid : [media.createChannel][4.6.7] 에서 생성한 sessionid이다.</li>
-</ul>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li><p>extra값은 null이다.</p></li>
-<li>
-<p>사용 예 </p>
-<pre><code>
-//callback 방식
-var options={};
-options.sessionid=’12345;
-gigagenie.media.destroyChannel(options,function(result_cd,result_msg,extra){
-if(result_cd===200){
-console.log(‘destroyChannel Success..’);
+- function destroyChannel(options,callback)
+- `options`
+  - `channeltype`: (String, Mandatory) `media.createChannel` 에서 생성한 channel type
+  - `sessionid`: (String, Mandatory) `media.createChannel` 에서 생성한 sessionid
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+options.sessionid = 'createchannelsessionid';
+gigagenie.media.destroyChannel(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("destroyChannel Success..");
     } else {
-console.log("destroyChannel Fail”);
+        console.log("destroyChannel Fail");
     }
 });
-
-</code><pre>
-
-[4.6.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.createChannel 
+```
