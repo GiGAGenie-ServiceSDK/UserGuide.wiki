@@ -1,35 +1,34 @@
-# 영상인식 서비스 중지
+# gigagenie.vision.stopFaceAnalysis
 
-<h2> gigagenie.vision.stopFaceAnalysis</h2>
+## API 설명
 
-<p>Camera 가 부착된 GiGA Genie에서 영상인식 서비스를 중지한다.</p>
-<ul>
-<li>
-<p>function stopFaceAnalysis(options,callback)</p>
-</li>
-<li>
-<p>options는 null이다.</p>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>extra값은 null이다.</p>
-</li>
-<li>
-<p>사용 예 </p>
-</li>
-</ul>
-<pre><code>//callback 방식
-gigagenie.vision.stopFaceAnalysis(null,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-	console.log("stopFaceAnalysis Success”);
+- **영상인식 서비스 중지 API**
+- Camera 가 부착된 GiGA Genie에서 영상인식 서비스를 중지함
+
+<br>
+
+## API 구조
+
+- function stopFaceAnalysis(options,callback)
+- `options`
+  - null
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - null
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback
+gigagenie.vision.stopFaceAnalysis(null, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("stopFaceAnalysis Success");
     } else {
-	console.log("stopFaceAnalysis Fail”);
+        console.log("stopFaceAnalysis Fail");
     }
 });
-</code></pre>
+```
