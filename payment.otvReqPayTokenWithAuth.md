@@ -1,48 +1,45 @@
-# OTV 결제 인증-토큰 요청
+# gigagenie.payment.otvReqPayTokenWithAuth
 
-<h2> gigagenie.payment.otvReqPayTokenWithAuth</h2>
+## API 설명
 
-<p>OTV 결제 토큰을 요청한다. 결제가 불가능한 경우(목소리 미등록, OPAY 회원 미가입 등등)의 경우 해당 인증-가입 단계를 진행하고 결제 토큰 발급이 된다.</p>
-<ul>
-<li>
-<p>function otvReqPayTokenWithAuth(options,callback)</p>
-</li>
-<li>
-<p>options 은 다음과 같다.</p>
-<ul>
-<li>options.homeShoppingCode : String, Mandatory제휴사 코드</li>
-<li>options.payOption: Number, Mandatory 인증방법(1: 리모콘, 2: 음성)</li>
-</ul>
-</li>
-<li>
-<p>result_cd 는 다음과 같이 정의된다.</p>
-<ul>
-<li>200: 성공</li>
-<li>500: 시스템 Error</li>
-</ul>
-</li>
-<li>
-<p>extra값은 200일 경우 다음이 전달된다.</p>
-<ul>
-<li>extra.reqResult: String 으로 인증 결과가 전달된다.</li>
-<li>extra.purchaseAuthToken : OTV 결제 토큰</li>
-</ul>
-</li>
-<li>
-<p>사용 예 </p>
-</li>
-</ul>
-<pre><code>//callback 방식
-var options={};
-options.homeShoppingCode=’1111111111’;
-options.payOption=2;
-gigagenie.payment.otvReqPayTokenWithAuth(options,function(result_cd,result_msg,extra){
-    if(result_cd===200){
-        if(extra.reqResult==’Success’){
-            console.log(‘PayToken:’+extra.purchaseAuthToken);
+- **OTV 결제 인증-토큰 요청 API**
+- OTV 결제 토큰을 요청함
+- 결제가 불가능한 경우(목소리 미등록, OPAY 회원 미가입 등등)의 경우 해당 인증-가입 단계 진행 후 결제 토큰을 발급함
+
+<br>
+
+## API 구조
+
+- function otvReqPayTokenWithAuth(options,callback)
+- `options`
+  - `homeShoppingCode`: (String, Mandatory) 제휴사 코드
+  - `payOption`: (Int, Mandatory) 인증 방법으로 다음 두 가지를 지원함
+    - `1`: 리모콘
+    - `2`: 음성
+  - `packageName`: (String, Mandatory) 패키지명
+- `result_cd`
+  - `200`: 성공
+  - `500`: 시스템 Error
+- `extra`
+  - `reqResult`: (String) 인증 결과
+  - `purchaseAuthToken`: (String) OTV 결제 토큰
+
+<br>
+
+## 사용 예시
+
+```javascript
+// callback 방식
+var options = {};
+options.homeShoppingCode = "1111111111";
+options.payOption = 2;
+gigagenie.payment.otvReqPayTokenWithAuth(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        if (extra.reqResult == "Success") {
+            console.log("PayToken: " + extra.purchaseAuthToken);
         }
     } else {
-        console.log("reqPayToken Fail”);
+        console.log("reqPayToken Fail");
     }
 });
-</code></pre>
+```
