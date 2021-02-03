@@ -32,7 +32,7 @@
 ```javascript
 // callback
 var options = {}
-options.eventTime = "20200525094723";
+options.eventTime = "202005250947230000";
 options.eventName = "view";
 options.eventCategory = "media";
 options.eventAdditionalInfo = [{
