@@ -37,7 +37,7 @@ options.eventName = "view";
 options.eventCategory = "media";
 options.eventAdditionalInfo = [{
     name: "mediaId", value: "MEDIA_ID_1234123"
-    name: "startTime", value: "20200525094723"
+    name: "startTime", value: "202005250947230000"
 }];
 options.eventWeight = 100;
 
