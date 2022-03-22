@@ -4,6 +4,10 @@
 
 - **소프트 키보드 표시 API**
 - 화면에 소프트키보드를 표시함
+- `options.mode` 값은 optional이나,  `1` 값을 세팅하여 전달하는 것을 권장함
+- 소프트 키보드에서 수신한 키보드 값은 JavaScript 에서 제공하는 키보드 관련 이벤트로 3rd party 서비스에서 직접 처리해야 함
+- **<u>`<input>` 태그를 포함하는 요소에 포커스될 경우 자동적으로 SoftKeyboard가 올라오며, 올라온 키보드의 언어 설정은 `mode` 로 처리하면 됨</u>**
+  - `showFlag` 를 `false` 로 설정하고 `mode` 를 `1` 로 설정하면 `<input>` 요소에 포커싱될 때 한글 키보드가 기본 값으로 보여짐
 
 <br>
 
@@ -11,7 +15,10 @@
 
 - function showSoftKeyboard(options,callback)
 - `options`
-  - `showFlag`: (Boolean, Mandatory) Softkeyboard 표시 여부
+  - `showFlag`: *(Boolean, Mandatory)* Softkeyboard 표시 여부
+  - `mode`: *(Int, Optional)* Default keyboard 세팅 값으로 다음 두 값 중 하나의 값을 가질 수 있음
+    - `0`: 영어 키보드(default)
+    - `1`: 한글 키보드
 - `result_cd`
   - `200`: 성공
   - `500`: 시스템 Error
@@ -26,6 +33,7 @@
 // callback 방식
 var options = {};
 options.showFlag = true;
+options.mode = 1;
 gigagenie.media.showSoftKeyboard(options, function (result_cd, result_msg, extra) {
     if (result_cd === 200) {
         console.log("showSoftKeyboard Success..");
@@ -34,3 +42,5 @@ gigagenie.media.showSoftKeyboard(options, function (result_cd, result_msg, extra
     }
 });
 ```
+
+<br>
