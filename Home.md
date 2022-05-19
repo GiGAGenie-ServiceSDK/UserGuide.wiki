@@ -28,7 +28,7 @@
 
 **<h4>[기가지니 1/2의 경우]</h4>**
 
-1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
+1. [GiGA Genie Developers](https://apilink.kt.co.kr/)에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
 
