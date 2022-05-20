@@ -59,7 +59,7 @@
     ![developermode_release](https://user-images.githubusercontent.com/32326946/30959727-fe2b348e-a47b-11e7-8bb7-d85fe1233a50.png)
 
 **<h4>[기가지니 LTE의 경우]</h4>**
-1. [GiGA Genie Developers](https://gigagenie.ai)에서 AppID를 발급 받으세요.
+1. [GiGA Genie Developers](https://apilink.kt.co.kr/)에서 AppID를 발급 받으세요.
 
 2. 기가지니 단말에서 "개발자모드"로 발화하여 개발자모드를 실행하세요.
 
