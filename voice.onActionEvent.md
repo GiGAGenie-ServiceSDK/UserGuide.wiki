@@ -14,7 +14,7 @@
 - function callback(extra)
   - `actioncode`: 발화 Intent와 동일
   - `actionpath`: 등록한 이동 Path
-  - `voiceid`: 화자 인식된 ContainerID 값(인식 안된 경우 "UNKNOWN", 화자식별등록이 안되어 있으면 "NONE" 전달)
+  - `voicerecid`: 화자 인식된 ContainerID 값(인식 안된 경우 "UNKNOWN", 화자식별등록이 안되어 있으면 "NONE" 전달)
   - `uword`: 발화한 문구
   - `parameter`: 대화 서버에서 전달하는 parameter JSON 값
 - `onActionEvent` 콜백이 정의되지 않으면 해당 `actionpath` 로 자동 이동한다.
