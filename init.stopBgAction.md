@@ -1,4 +1,4 @@
-# gigagenie.init.stopBgAction
+# ~~gigagenie.init.stopBgAction~~ *(Deprecated)*
 
 ## API 설명
 
