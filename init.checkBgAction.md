@@ -1,4 +1,4 @@
-# gigagenie.init.checkBgAction
+# ~~gigagenie.init.checkBgAction~~ *(Deprecated)*
 
 ## API 설명
 
