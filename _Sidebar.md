@@ -9,16 +9,16 @@
   * [gigagenie.init][4.1.1]
   * [gigagenie.init.changeContainerId][4.1.2]
   * [gigagenie.init.onAppStatusChange][4.1.3]
-  * [gigagenie.init.startBgAction][4.1.5]
-  * [gigagenie.init.stopBgAction][4.1.6]
-  * [gigagenie.init.checkBgAction][4.1.7]
-  * [gigagenie.init.startFgAction][4.1.8]
-  * [gigagenie.init.stopFgAction][4.1.9]
-  * [gigagenie.init.checkFgAction][4.1.10]
-  * [gigagenie.init.fgCall][4.1.11]
-  * [gigagenie.init.onFgCall][4.1.12]
-  * [gigagenie.init.bgCall][4.1.13]
-  * [gigagenie.init.onBgCall][4.1.14]
+  * ~~[gigagenie.init.startBgAction][4.1.5]~~
+  * ~~[gigagenie.init.stopBgAction][4.1.6]~~
+  * ~~[gigagenie.init.checkBgAction][4.1.7]~~
+  * ~~[gigagenie.init.startFgAction][4.1.8]~~
+  * ~~[gigagenie.init.stopFgAction][4.1.9]~~
+  * ~~[gigagenie.init.checkFgAction][4.1.10]~~
+  * ~~[gigagenie.init.fgCall][4.1.11]~~
+  * ~~[gigagenie.init.onFgCall][4.1.12]~~
+  * ~~[gigagenie.init.bgCall][4.1.13]~~
+  * ~~[gigagenie.init.onBgCall][4.1.14]~~
   * [gigagenie.init.runApp][4.1.15]
 * **Voice API**
   * [voice.getVoiceText][4.2.1]
