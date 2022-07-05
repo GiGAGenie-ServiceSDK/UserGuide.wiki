@@ -1,4 +1,4 @@
-# gigagenie.init.fgCall
+# ~~gigagenie.init.fgCall~~ *(Deprecated)*
 
 ## API 설명
 
