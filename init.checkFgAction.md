@@ -1,4 +1,4 @@
-# gigagenie.init.checkFgAction
+# ~~gigagenie.init.checkFgAction~~ *(Deprecated)*
 
 ## API 설명
 
