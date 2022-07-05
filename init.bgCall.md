@@ -1,4 +1,4 @@
-# gigagenie.init.bgCall
+# ~~gigagenie.init.bgCall~~ *(Deprecated)*
 
 ## API 설명
 
