@@ -1,4 +1,4 @@
-# gigagenie.init.onFgCall
+# ~~gigagenie.init.onFgCall~~ *(Deprecated)*
 
 ## API 설명
 
