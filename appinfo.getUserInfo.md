@@ -49,7 +49,7 @@ gigagenie.appinfo.getUserInfo(null, function (result_cd, result_msg, extra) {
         var kwsid = extra.kwsid;
         var ispin = extra.ispin;
         var regspeaker = extra.regspeaker
-        console.log("UserNickName:" + usernickname + " kwsid:" + kwsid + " regspeaker:" + regsepaker);
+        console.log("UserNickName:" + usernickname + " kwsid:" + kwsid + " regspeaker:" + regspeaker);
         if (ispin) console.log("ispin is true");
         else console.log("ispin is false");
     } else {
