@@ -67,6 +67,6 @@ gigagenie.init(options).then(function (extra) {
 });
 ```
 
-활용 예제는 [[(GiGA Genie 구구단)](https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine)](https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine)에서 확인 가능합니다
+활용 예제는 [GiGA Genie 구구단](https://github.com/GiGAGenie-ServiceSDK/gigagenie-ninenine)에서 확인 가능합니다
 
 <br>
