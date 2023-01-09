@@ -36,6 +36,7 @@
     - `GGENIE3ATV`: 기가지니3 AndroidTV
     - `GGENIELTE`: 기가지니 LTE1
     - `GGENIELTE2`: 기가지니 LTE2
+    - `GGENIESOUNDBAR`: 기가지니 TV Soundbar
   - `displayflag`:  *(String)* 화면 지원 여부 전달
     - `Y`: WindowType이 FW, OW, FN, ON 일 경우 
     - `N`: WindowType이 BS, BN인 경우
