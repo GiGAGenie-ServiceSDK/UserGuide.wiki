@@ -1,1 +1,1 @@
-Copyright ⓒ 2017-2022 kt corp. All rights reserved.
+Copyright ⓒ 2017-2023 kt corp. All rights reserved.
