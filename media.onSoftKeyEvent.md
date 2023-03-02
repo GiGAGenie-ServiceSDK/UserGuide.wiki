@@ -6,6 +6,7 @@
 - KeyEvent를 발생시키지 않는 한글 소프트 키 이벤트를 수신함
 - 영어 입력은 eventListener를 사용해 수신
 - [showSoftKeyboard](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard) API 참고
+- Container 18.00.03 버전 이상 사용가능
 
 <br>
 
