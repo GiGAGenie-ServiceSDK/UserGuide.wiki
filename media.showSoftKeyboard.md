@@ -8,7 +8,7 @@
 - 소프트 키보드에서 수신한 키보드 값은 JavaScript 에서 제공하는 키보드 관련 이벤트로 3rd party 서비스에서 직접 처리해야 함
 - **<u>`<input>` 태그를 포함하는 요소에 포커스될 경우 자동적으로 SoftKeyboard가 올라오며, 올라온 키보드의 언어 설정은 `mode` 로 처리하면 됨</u>**
   - `showFlag` 를 `false` 로 설정하고 `mode` 를 `1` 로 설정하면 `<input>` 요소에 포커싱될 때 한글 키보드가 기본 값으로 보여짐
-
+- 한글 사용시 onSoftKeyEvent 사용해 keyevent 받아 직접 처리해야 함([onSoftKeyEvent](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onSoftKeyEvent) API 참고)
 <br>
 
 ## API 구조
