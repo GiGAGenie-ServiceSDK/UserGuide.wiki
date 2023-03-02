@@ -5,7 +5,7 @@
 - **한글 소프트 키 이벤트 수신 API**
 - KeyEvent를 발생시키지 않는 한글 소프트 키 이벤트를 수신함
 - 영어 입력은 eventListener를 사용해 수신
-- [[showSoftKeyboard](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard)](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard) API 참고
+- [showSoftKeyboard](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.showSoftKeyboard) API 참고
 
 <br>
 
