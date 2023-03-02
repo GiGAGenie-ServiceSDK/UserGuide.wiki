@@ -77,6 +77,7 @@
   * [media.setOTVChannel][4.6.14]
   * [media.sendMsgToOTVWebApp][4.6.15]
   * [media.onOTVWebAppMsg][4.6.16]
+  * [media.onSoftKeyEvent][4.6.17]
 * **Payment API**
   * [payment.otvCheckUser][4.7.1]
   * [payment.otvReqPayToken][4.7.2]
@@ -177,6 +178,7 @@
 [4.6.14]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.setOTVChannel
 [4.6.15]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.sendMsgToOTVWebApp
 [4.6.16]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onOTVWebAppMsg
+[4.6.17]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/media.onSoftKeyEvent
 
 [4.7]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/4.7-Payment-API
 [4.7.1]: https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/payment.otvCheckUser
