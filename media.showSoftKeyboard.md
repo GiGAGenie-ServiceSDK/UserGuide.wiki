@@ -20,6 +20,9 @@
   - `mode`: *(Int, Optional)* Default keyboard 세팅 값으로 다음 두 값 중 하나의 값을 가질 수 있음
     - `0`: 영어 키보드(default)
     - `1`: 한글 키보드
+  - `inputmode`: *(Int, Optional)* 기본 키보드 및 가상 키보드 설정을 변경할 수 있음
+    - `0`: 기본 키보드(default)
+    - `1`: 한글 입력을 onSoftKeyEvent로 받는 옵션(**사용 후 원복 필요**)
 - `result_cd`
   - `200`: 성공
   - `500`: 시스템 Error
@@ -30,10 +33,11 @@
 ## 사용 예시
 
 ```javascript
-// callback 방식
+// input tag 직접 접근이 불가할 때 사용
 var options = {};
 options.showFlag = true;
 options.mode = 1;
+options.inputmode = 1;
 gigagenie.media.showSoftKeyboard(options, function (result_cd, result_msg, extra) {
     if (result_cd === 200) {
         console.log("showSoftKeyboard Success..");
@@ -41,6 +45,20 @@ gigagenie.media.showSoftKeyboard(options, function (result_cd, result_msg, extra
         console.log("showSoftKeyboard Fail");
     }
 });
+
+//기본 키보드 입력 방식으로 원복
+var options = {};
+options.showFlag = false;
+options.mode = 1;
+options.inputmode = 0;
+gigagenie.media.showSoftKeyboard(options, function (result_cd, result_msg, extra) {
+    if (result_cd === 200) {
+        console.log("showSoftKeyboard Success..");
+    } else {
+        console.log("showSoftKeyboard Fail");
+    }
+});
+
 ```
 
 <br>
