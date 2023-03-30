@@ -24,8 +24,8 @@
 
 ```javascript
 // callback 방식
-gigagenie.appinfo.onChangeUser(function (extra) {
-    console.log('Changed User:' + extra.changedContainerId);
-});
+gigagenie.appinfo.onChangeUser = function (extra) {
+   console.log(JSON.stringify(extra));
+};
 ```
 
