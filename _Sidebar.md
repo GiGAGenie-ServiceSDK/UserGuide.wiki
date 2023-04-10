@@ -4,6 +4,7 @@
 * [참고사항][5. 참고사항]
 * [통합개발환경][8. 통합개발환경]
 * [Appendix][6. 별첨]
+* [기가지니 웹앱 로그 관리 가이드](https://github.com/GiGAGenie-ServiceSDK/UserGuide/wiki/7.%EA%B8%B0%EA%B0%80%EC%A7%80%EB%8B%88-%EC%9B%B9%EC%95%B1-%EB%A1%9C%EA%B7%B8-%EA%B4%80%EB%A6%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * [API 전체 보기][3. Namespace별 서비스 제공 목록]
 * **API초기화**
   * [gigagenie.init][4.1.1]
