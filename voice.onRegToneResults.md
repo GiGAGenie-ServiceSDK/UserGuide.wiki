@@ -24,7 +24,7 @@
 
 ```javascript
 // callback
-gigagenie.voice.onRegToneResult = function (extra) {
+gigagenie.voice.onRegToneResults = function (extra) {
     if (extra.reqEvent === "01") {
         // 적절한 Code 작성 필요
     } else if (extra.reqEvent === "03") {
