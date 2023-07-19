@@ -26,7 +26,7 @@
 // callback 방식
 var options = {};
 gigagenie.appinfo.getScreenLimit(options, function (result_cd, result_msg, extra) {
-    if (result_cd === 200 && extra.limit == true) {
+    if (result_cd === 200 && extra.limit == false) {
         console.log("Display is avaliable");
     } else {
         console.log("getDisplayAvailable is fail.");
