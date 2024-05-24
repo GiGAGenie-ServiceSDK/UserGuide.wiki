@@ -35,7 +35,7 @@ options.key = 'appusername';
 options.data = 'helloappdata';
 gigagenie.appdata.setKeyData(options, function (result_cd, result_msg, extra) {
     if (result_cd === 200) {
-        console.log(options.key + ":" + extra.data + " is set");
+        console.log(options.key + ":" + options.data + " is set");
     } else {
         console.log("Error");
     }
@@ -46,7 +46,7 @@ options.namespace = 'userappprofile';
 options.key = 'appusername';
 options.data = 'helloappdata';
 gigagenie.appdata.setKeyData(options).then(function (extra) {
-    console.log(options.key + ":" + extra.data + " is set");
+    console.log(options.key + ":" + options.data + " is set");
 }).catch(function (result_cd, result_msg, extra) {
     console.log("Error");
 })
