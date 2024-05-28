@@ -34,6 +34,7 @@
     - `GGENIETABLETV2`: 기가지니 TableTV2
     - `ATV`: 기가지니A
     - `GGENIE3ATV`: 기가지니3 AndroidTV
+    - `GGENIE2ATV`: 기가지니2 AndroidTV
     - `GGENIELTE`: 기가지니 LTE1
     - `GGENIELTE2`: 기가지니 LTE2
     - `GGENIESOUNDBAR`: 기가지니 TV Soundbar
